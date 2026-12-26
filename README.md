@@ -6,19 +6,19 @@ Veri mühendisi ve web tasarımcısıyım. Dil modellerini şirketlerin gerçek 
 
 ## Projeler
 
-Her proje bir sektörün işine odaklanır ve API anahtarı olmadan denenebilir.
+Her proje bir sektörün işine odaklanır ve API anahtarı olmadan denenebilir. Dördü kurulum istemeyen hazır program: indirip çift tıklayın, örnek verilerle açılır.
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Avdylresuldev/lojistik-evrak-asistani"><img src="assets/profil/lojistik.png" alt="Sevkiyat belgeleri ekranı"></a>
       <h3><a href="https://github.com/Avdylresuldev/lojistik-evrak-asistani">Lojistik Evrak Asistanı</a></h3>
-      Fatura, irsaliye ve gümrük belgelerini okur, birbiriyle karşılaştırır. Yalnızca şüpheli belge insana gider.
+      Fatura, irsaliye ve gümrük belgelerini karşılaştırır. Hatayı belgenin üstünde gösterir, ne yapılacağını söyler.<br><br><a href="https://github.com/Avdylresuldev/lojistik-evrak-asistani/releases/latest/download/EvrakAsistani.exe"><b>Windows için indir, çift tıkla, dene</b></a>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Avdylresuldev/sigorta-hasar-asistani"><img src="assets/profil/sigorta.png" alt="Hasar dosyaları ekranı"></a>
       <h3><a href="https://github.com/Avdylresuldev/sigorta-hasar-asistani">Sigorta Hasar Asistanı</a></h3>
-      Hasar ihbarını okur, dosyayı nedenini yazarak önceliklendirir, poliçe sorusuna kaynağıyla cevap verir.
+      Hasar ihbarını okur, eksik bilgiyi bulup mesajını hazırlar, poliçe sorusuna maddeyi göstererek cevap verir.<br><br><a href="https://github.com/Avdylresuldev/sigorta-hasar-asistani/releases/latest/download/HasarAsistani.exe"><b>Windows için indir, çift tıkla, dene</b></a>
     </td>
   </tr>
   <tr>
@@ -30,14 +30,14 @@ Her proje bir sektörün işine odaklanır ve API anahtarı olmadan denenebilir.
     <td valign="top">
       <a href="https://github.com/Avdylresuldev/gayrimenkul-ilan-yazari"><img src="assets/profil/gayrimenkul.png" alt="İlan denetleme ekranı"></a>
       <h3><a href="https://github.com/Avdylresuldev/gayrimenkul-ilan-yazari">Gayrimenkul İlan Yazarı</a></h3>
-      İlan metni yazar, her iddiayı veriyle karşılaştırır. Uydurma özellik içeren metin yayınlanmaz.
+      İlan metni yazar, metni evin bilgileriyle karşılaştırır. Yanlış sözün üstünü çizer, tek tıkla düzeltir.<br><br><a href="https://github.com/Avdylresuldev/gayrimenkul-ilan-yazari/releases/latest/download/IlanYazari.exe"><b>Windows için indir, çift tıkla, dene</b></a>
     </td>
   </tr>
   <tr>
     <td valign="top">
       <a href="https://github.com/Avdylresuldev/hastane-mesaj-yonlendirici"><img src="assets/profil/hastane.png" alt="Hastane mesaj kutusu ekranı"></a>
       <h3><a href="https://github.com/Avdylresuldev/hastane-mesaj-yonlendirici">Hastane Mesaj Yönlendirici</a></h3>
-      Mesajı doğru birime ayırır, acil olabilecek mesajı modelden önce yakalar.
+      Hastaya önce acil durumu sorar, mesajı ilgili birime ayırır, bakılmayan mesajı öne çıkarır.<br><br><a href="https://github.com/Avdylresuldev/hastane-mesaj-yonlendirici/releases/latest/download/MesajYonlendirici.exe"><b>Windows için indir, çift tıkla, dene</b></a>
     </td>
     <td valign="top">
       <a href="https://github.com/Avdylresuldev/kvkk-maskeleme"><img src="assets/profil/kvkk.png" alt="Maskeleme demo çıktısı"></a>
