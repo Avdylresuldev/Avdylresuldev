@@ -1,0 +1,292 @@
+{
+  "version": "1.0",
+  "concept_options": [
+    {
+      "id": "A",
+      "title": "Kaldıraç: Yüzde 1",
+      "hook": "Yüz dolarınla on bin dolarlık işlem açtırıyorlar.",
+      "narrative_structure": "problem_solution",
+      "visual_approach": "Kinetik tipografi + tek bir kaldıraç/tahterevalli motifi; kırık beyaz zemin, tek vurgu rengi, dev '%1'; geçişler kaldıraç kolundan ve yüzde işaretinden doğar.",
+      "target_platform": "tiktok",
+      "target_audience": "Yeni başlayan Türkçe konuşan forex/altın trader'ları",
+      "target_duration_seconds": 38,
+      "key_points": [
+        "1:100 = yüz doların yüzle çarpılması",
+        "Kazanç da kayıp da ×100",
+        "%1 ters hareket teminatı bitirir",
+        "Altın günde ≈ %2 oynuyor",
+        "Kural: işlem başı risk en fazla %1"
+      ],
+      "cta": "Kaldıraçla işlem açan arkadaşına gönder",
+      "tone": "sakin, net, dürüst",
+      "why_this_works": "Saf aritmetik, tartışmalı iddia yok; kancadaki sayı ile sondaki kural aynı sayı (%1) olduğu için ödül güçlü."
+    },
+    {
+      "id": "B",
+      "title": "Altındaki Cümle",
+      "hook": "Avrupa'da her forex reklamının altına bir cümle yazmak zorunlu.",
+      "narrative_structure": "myth_busting",
+      "visual_approach": "Arayüz odaklı: sahte reklam kartı, büyüteçle ince yazıya zoom, koyu zemin + tek vurgu.",
+      "target_platform": "tiktok",
+      "target_audience": "Yeni başlayan Türkçe konuşan forex/altın trader'ları",
+      "target_duration_seconds": 35,
+      "key_points": [
+        "ESMA: hesapların %74–89'u kaybediyor",
+        "AB sınırı 1:30 / altın 1:20",
+        "Sana sunulan 1:500"
+      ],
+      "cta": "Kaydet",
+      "tone": "sakin, net, dürüst",
+      "why_this_works": "Yasal uyarı merak açığı yaratır; ESMA birincil kaynak."
+    },
+    {
+      "id": "C",
+      "title": "Sinyal Kanalı, 35 Saniye",
+      "hook": "Sinyal kanalından her ay para çeken var mı?",
+      "narrative_structure": "story",
+      "visual_approach": "Sohbet balonlarıyla anlatım (Telegram benzeri arayüz), piyon karakterleri; en güçlü bilgi (%40) sonda.",
+      "target_platform": "tiktok",
+      "target_audience": "Yeni başlayan Türkçe konuşan forex/altın trader'ları",
+      "target_duration_seconds": 37,
+      "key_points": [
+        "Araba kiralık, ekran görüntüsü demo",
+        "Link = her işlemden pay",
+        "Kaybedince %40'a kadarı ona gidiyor"
+      ],
+      "cta": "Yoruma yaz",
+      "tone": "sakin, net, dürüst",
+      "why_this_works": "Kullanıcının en güçlü içeriğinin kısa kurgusu; iddianın kaynağı kullanıcıdan teyit edilmeli."
+    },
+    {
+      "id": "D",
+      "title": "20 Milyar Dolar ve Yüzde 1",
+      "hook": "Bu adam yirmi milyar doları birkaç günde kaybetti.",
+      "narrative_structure": "story",
+      "visual_approach": "A konseptinin görsel dili (kinetik tipografi, kaldıraç motifi, dev %1) + açılışta sıfıra düşen sayaç; gerçek fotoğraf yok, siluet/piyon.",
+      "target_platform": "tiktok",
+      "target_audience": "Yeni başlayan trader'lar (TikTok kitlesi Türkmence)",
+      "target_duration_seconds": 45,
+      "key_points": [
+        "Bill Hwang 2021'de ~20 milyar dolar kaybetti",
+        "Sebep: kaldıraç ve teminat çağrıları",
+        "Sana sunulan: 100 kat",
+        "%1 ters hareket yeter; altın günde ≈ %2 oynuyor",
+        "Kural: işlem başı risk en fazla %1"
+      ],
+      "cta": "Kaldıraçla işlem açan arkadaşına gönder",
+      "tone": "sakin, net, dürüst",
+      "why_this_works": "Hesabın kendi verisi: kişi + büyük sayı kancalı hikâyeler 5,9–8,9 bin izlenme alırken haber/genel konular 400–950'de kaldı. A'nın doğrulanmış içeriği korunur."
+    }
+  ],
+  "selected_concept": {
+    "concept_id": "D",
+    "rationale": "TikTok hesap verisine göre kanca, hesabın en iyi çalışan kalıbına (kişi + büyük sayı) çevrildi; gövde ve ödül A konseptinden. Kullanıcı onayı bekleniyor.",
+    "modifications": [
+      "Kanca A'dan D'ye değişti",
+      "Süre 38 → ~45 sn"
+    ]
+  },
+  "production_plan": {
+    "pipeline": "animation",
+    "renderer_family": "animation-first",
+    "render_runtime": "hyperframes",
+    "composition_mode": "atelier",
+    "delivery_promise": {
+      "promise_type": "motion_led",
+      "motion_required": true,
+      "tone_mode": "sakin-net eğitim",
+      "quality_floor": "presentable"
+    },
+    "stages": [
+      {
+        "stage": "script",
+        "tools": [],
+        "approach": "8 adımlı formül, 100 kelime, ~45 sn; seslendirmeyi kullanıcı kaydedecek."
+      },
+      {
+        "stage": "scene_plan",
+        "tools": [
+          {
+            "tool_name": "transcriber",
+            "role": "Kullanıcının ses kaydından kelime zamanlaması",
+            "available": true
+          }
+        ],
+        "approach": "Sahne süreleri kullanıcının ses kaydına göre kilitlenir; ekranda en fazla 5 kelime."
+      },
+      {
+        "stage": "assets",
+        "tools": [
+          {
+            "tool_name": "pixabay_music",
+            "role": "Telifsiz fon müziği (isteğe bağlı)",
+            "available": true
+          }
+        ],
+        "approach": "Görseller kodla çizilir (SVG/CSS); üretilmiş görsel yok."
+      },
+      {
+        "stage": "compose",
+        "tools": [
+          {
+            "tool_name": "video_compose",
+            "role": "HyperFrames render 1080×1920",
+            "available": true
+          },
+          {
+            "tool_name": "audio_mixer",
+            "role": "Ses + müzik miksi",
+            "available": true
+          }
+        ],
+        "approach": "1080×1920, 30 fps; ses −14/−15 LUFS."
+      }
+    ],
+    "quality_tradeoffs": [
+      {
+        "tradeoff": "Remotion bu ortamda kurulu değil (node_modules yok); yalnızca HyperFrames ve FFmpeg hazır.",
+        "recommendation": "HyperFrames ile ilerle; kinetik tipografiye uygun."
+      },
+      {
+        "tradeoff": "Atelier (elle yazılmış) kompozisyon şablona göre daha fazla iterasyon ister.",
+        "recommendation": "Tek parça vitrin videosu olduğu için atelier."
+      }
+    ],
+    "alternative_paths": [
+      {
+        "description": "Remotion kurulup (npm install) önceki React sahneleri yeniden kullanılır",
+        "total_cost_usd": 0,
+        "quality_level": "standard"
+      },
+      {
+        "description": "Şablon (templated) HyperFrames blokları ile hızlı taslak",
+        "total_cost_usd": 0,
+        "quality_level": "budget"
+      }
+    ]
+  },
+  "cost_estimate": {
+    "total_estimated_usd": 0.0,
+    "budget_cap_usd": 2.0,
+    "budget_verdict": "within_budget",
+    "line_items": [
+      {
+        "tool": "kullanıcı ses kaydı",
+        "operation": "Seslendirme (TTS yok; 0/13 TTS sağlayıcı yapılandırılmış)",
+        "estimated_usd": 0.0
+      },
+      {
+        "tool": "video_compose (hyperframes)",
+        "operation": "Yerel render",
+        "estimated_usd": 0.0
+      },
+      {
+        "tool": "pixabay_music",
+        "operation": "Telifsiz müzik arama/indirme (isteğe bağlı)",
+        "estimated_usd": 0.0
+      }
+    ]
+  },
+  "approval": {
+    "status": "pending",
+    "user_notes": "Kullanıcı konu seçimini ajana bıraktı ve metni istedi; konsept + metin onayı ses kaydı gönderilince kesinleşir."
+  },
+  "metadata": {
+    "narration_draft": [
+      {
+        "step": "1 Dikkat çek",
+        "text": "Bu adam yirmi milyar doları birkaç günde kaybetti.",
+        "on_screen": "$20.000.000.000 → 0"
+      },
+      {
+        "step": "2 Söz ver",
+        "text": "Onu batıran şey şu an senin hesabında da var. Sonunda tek bir sayı vereceğim.",
+        "on_screen": "Sonunda: tek bir sayı"
+      },
+      {
+        "step": "3 Birinci bilgi",
+        "text": "Adı Bill Hwang. Yıl iki bin yirmi bir. Kendi parasından kat kat büyük işlemler açmıştı.",
+        "on_screen": "Bill Hwang · 2021"
+      },
+      {
+        "step": "4 Merak",
+        "text": "Ama asıl mesele o değil.",
+        "on_screen": "Asıl mesele o değil"
+      },
+      {
+        "step": "5 İkinci bilgi",
+        "text": "Buna kaldıraç deniyor. Kazancı da büyütür, kaybı da.",
+        "on_screen": "Kaldıraç"
+      },
+      {
+        "step": "6 Yeniden merak",
+        "text": "Peki sana kaç kat veriyorlar?",
+        "on_screen": "Sana: kaç kat?"
+      },
+      {
+        "step": "7 En güçlü bilgi",
+        "text": "Yüz kat. Yüz dolarınla on bin dolarlık işlem açarsan, fiyatın yüzde bir ters gitmesi yeter: paran biter.",
+        "on_screen": "×100 · −%1 = $0",
+        "footnote": "Gerçekte platform daha erken kapatır (stop-out)."
+      },
+      {
+        "step": "7 En güçlü bilgi",
+        "text": "Altın, sıradan bir günde bunun iki katı oynuyor.",
+        "on_screen": "Altın: günde ≈ %2",
+        "footnote": "2026 günlük ortalama aralık %2,2–2,6"
+      },
+      {
+        "step": "8 Harekete geçir",
+        "text": "O sayı: yüzde bir. Tek işlemde hesabının en fazla yüzde birini riske at. Kaldıraçla işlem açan arkadaşına gönder.",
+        "on_screen": "%1",
+        "footnote": "Yatırım tavsiyesi değildir."
+      },
+      {
+        "step": "İmza",
+        "text": "Ben Scalperresss.",
+        "on_screen": "Scalperresss"
+      }
+    ],
+    "narration_word_count": 100,
+    "music_options_pending": [
+      "Pixabay'den telifsiz parça",
+      "Kullanıcının kendi parçası (music_library/)",
+      "Müziksiz, yalnızca efekt"
+    ],
+    "provider_comparison": [
+      {
+        "capability": "seslendirme",
+        "options": [
+          {
+            "name": "kullanıcı kaydı",
+            "cost_usd": 0,
+            "available": true
+          },
+          {
+            "name": "TTS",
+            "cost_usd": null,
+            "available": false,
+            "note": "0/13 yapılandırılmış"
+          }
+        ]
+      },
+      {
+        "capability": "müzik",
+        "options": [
+          {
+            "name": "pixabay_music",
+            "cost_usd": 0,
+            "available": true
+          },
+          {
+            "name": "müzik üretimi",
+            "cost_usd": null,
+            "available": false,
+            "note": "0/5 yapılandırılmış"
+          }
+        ]
+      }
+    ],
+    "language_pending": "Türkçe metin hazır; TikTok kitlesi Türkmence olduğu için Türkmence taslak da sunuldu. Dil kararı kullanıcıda."
+  }
+}

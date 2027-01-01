@@ -1,0 +1,260 @@
+{
+  "version": "1.0",
+  "topic": "Kaldıraç (1:100) ve yüzde 1 kuralı — 40 saniyelik dikey motion-graphics video (Scalperresss, Türkçe)",
+  "research_date": "2027-01-01",
+  "landscape": {
+    "existing_content": [
+      {
+        "title": "Margin and leverage: how a 1% move can wipe a $100 account",
+        "source": "https://gccbrokers.com/en/insights/margin-and-leverage-how-a-1-move-can-wipe-a-100-account",
+        "angle": "Sayısal örnekle uyarı",
+        "what_it_covers": "1:100'de teminatın pozisyonun %1'i olduğu ve %1 ters hareketin teminatı sıfırladığı"
+      },
+      {
+        "title": "Margin, Leverage and Free Margin: How a Normal Trade Ends in a Stop Out",
+        "source": "https://www.mql5.com/en/blogs/post/779792",
+        "angle": "Stop-out mekaniği",
+        "what_it_covers": "Margin call %100, stop-out tipik %50; pozisyonun %1'den önce kapatılması"
+      },
+      {
+        "title": "What Does 1:100 Leverage Mean? Why Most Traders Should Never Use It",
+        "source": "https://leverage.trading/what-is-100x-leverage",
+        "angle": "Yeni başlayana uyarı",
+        "what_it_covers": "Kaldıracın kazancı ve kaybı aynı oranda büyütmesi; gerçek tasfiyenin %1'den önce gelmesi"
+      },
+      {
+        "title": "Larry Hite's 1% Risk Rule",
+        "source": "https://www.ebc.com/forex/larry-hite-1-percent-risk-rule",
+        "angle": "Pozisyon büyüklüğü kuralı",
+        "what_it_covers": "İşlem başına planlanan kaybı hesabın ~%1'i ile sınırlamak"
+      }
+    ],
+    "saturated_angles": [
+      "Uzun İngilizce blog yazıları ve hesap makinesi anlatımları",
+      "Genel 'kaldıraç risklidir' uyarıları"
+    ],
+    "underserved_gaps": [
+      "'Yüzde 1' sayısını hem tehlike hem kural olarak tek bir fikre bağlayan kısa Türkçe motion-graphics anlatım",
+      "Altının güncel günlük oynaklığıyla somutlaştırılmış örnek"
+    ]
+  },
+  "data_points": [
+    {
+      "claim": "1:100 kaldıraçta teminat pozisyonun %1'idir; %1 ters hareket yatırılan teminatın tamamına eşittir.",
+      "source_url": "https://gccbrokers.com/en/insights/margin-and-leverage-how-a-1-move-can-wipe-a-100-account",
+      "source_name": "GCC Brokers",
+      "credibility": "secondary_source",
+      "surprise_factor": "surprising",
+      "usable_as": "ana bilgi (en güçlü bilgi)"
+    },
+    {
+      "claim": "Tipik aracı kurumda margin call %100, stop-out %50 (kuruma göre %20–50) teminat seviyesinde tetiklenir; pozisyon %1 hareketten önce kapatılır.",
+      "source_url": "https://www.mql5.com/en/blogs/post/779792",
+      "source_name": "MQL5 blog",
+      "credibility": "secondary_source",
+      "surprise_factor": "notable",
+      "usable_as": "ekran dipnotu (doğruluk notu)"
+    },
+    {
+      "claim": "Altının (XAUUSD) 2026 ortalama günlük aralığı fiyatın %2,63'ü, medyanı %2,20; 2024'te %1,38 idi.",
+      "source_url": "https://www.mql5.com/en/blogs/post/778649",
+      "source_name": "MQL5 blog (22 Ekim 2026'ya kadar veri)",
+      "credibility": "secondary_source",
+      "surprise_factor": "surprising",
+      "usable_as": "somut örnek"
+    },
+    {
+      "claim": "ESMA analizine göre perakende CFD hesaplarının %74–89'u para kaybediyor; AB'de perakende kaldıraç üst sınırı majör pariteler 30:1, altın 20:1 (2018 kararı; 2027 durumu ayrıca doğrulanmadı).",
+      "source_url": "https://esma.europa.eu/press-news/esma-news/esma-agrees-prohibit-binary-options-and-restrict-CFDS-protect-retail-investors",
+      "source_name": "ESMA",
+      "credibility": "primary_source",
+      "surprise_factor": "notable",
+      "usable_as": "alternatif konsept B"
+    },
+    {
+      "claim": "%1 kuralı: tek işlemde planlanan kayıp (stop çalışırsa) hesabın yaklaşık %1'ini geçmez; risk teminat değil, stop'taki kayıptır.",
+      "source_url": "https://www.ebc.com/forex/larry-hite-1-percent-risk-rule",
+      "source_name": "EBC",
+      "credibility": "secondary_source",
+      "surprise_factor": "expected",
+      "usable_as": "sonuç / kural"
+    },
+    {
+      "claim": "Bill Hwang (Archegos) Mart 2021'de teminat çağrılarını karşılayamadı ve yaklaşık 20 milyar dolar kaybetti; WSJ'ye göre yaklaşık 10 günde, bazı haberlerde iki günde. Metinde 'birkaç günde' kullanıldı; kaldıraç katsayısı doğrulanmadığı için sayı verilmedi.",
+      "source_url": "https://en.wikipedia.org/wiki/Bill_Hwang",
+      "source_name": "Wikipedia (WSJ'ye atıfla)",
+      "credibility": "secondary_source",
+      "surprise_factor": "surprising",
+      "usable_as": "kanca (kişi + büyük sayı)"
+    }
+  ],
+  "audience_insights": {
+    "common_questions": [
+      "Kaldıraç nedir?",
+      "100 dolarla ne kadarlık işlem açılır?",
+      "Hesabım neden bu kadar hızlı sıfırlandı?"
+    ],
+    "misconceptions": [
+      {
+        "myth": "Fiyat yarıya düşmeden param bitmez.",
+        "reality": "1:100 tam kaldıraçta %1 ters hareket teminatın tamamına eşittir; platform daha da erken kapatır."
+      },
+      {
+        "myth": "Kaldıraç sadece kazancı büyütür.",
+        "reality": "Kaybı da aynı oranda büyütür."
+      }
+    ],
+    "knowledge_level": "beginner",
+    "pain_points": [
+      "Sinyal kanalları ve hızlı kazanç vaadi",
+      "Küçük hesapla büyük işlem açma isteği"
+    ]
+  },
+  "angles_discovered": [
+    {
+      "name": "Yüzde 1",
+      "hook": "Yüz dolarınla on bin dolarlık işlem açtırıyorlar.",
+      "type": "contrarian",
+      "why_now": "Altının günlük aralığı 2026'da %2'yi geçti; %1 ters hareket sıradan bir gün.",
+      "grounded_in": [
+        "1:100 = %1 teminat",
+        "Altın 2026 günlük aralık %2,2–2,6",
+        "%1 risk kuralı"
+      ]
+    },
+    {
+      "name": "Altındaki cümle",
+      "hook": "Avrupa'da her forex reklamının altına bir cümle yazmak zorunlu.",
+      "type": "data_driven",
+      "why_now": "Offshore kurumlar 1:500 sunarken AB sınırı 1:30.",
+      "grounded_in": [
+        "ESMA %74–89",
+        "ESMA 30:1 / 20:1"
+      ]
+    },
+    {
+      "name": "Sinyal kanalı, 35 saniye",
+      "hook": "Sinyal kanalından her ay para çeken var mı?",
+      "type": "narrative",
+      "why_now": "Kullanıcının 90 sn'lik videosunun en güçlü bilgisi 35. saniyede bitiyor; kısa kurgu daha güçlü.",
+      "grounded_in": [
+        "Referans analizi: kullanıcının kendi videosu (iddianın kaynağı kullanıcıda)"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://gccbrokers.com/en/insights/margin-and-leverage-how-a-1-move-can-wipe-a-100-account",
+      "title": "Margin and leverage: how a 1% move can wipe a $100 account",
+      "used_for": "1:100 aritmetiği",
+      "reliability": "secondary"
+    },
+    {
+      "url": "https://www.mql5.com/en/blogs/post/779792",
+      "title": "Margin, Leverage and Free Margin: How a Normal Trade Ends in a Stop Out",
+      "used_for": "stop-out seviyeleri",
+      "reliability": "secondary"
+    },
+    {
+      "url": "https://leverage.trading/what-is-100x-leverage",
+      "title": "What Does 1:100 Leverage Mean?",
+      "used_for": "sadeleştirme uyarıları",
+      "reliability": "secondary"
+    },
+    {
+      "url": "https://www.mql5.com/en/blogs/post/778649",
+      "title": "Average Daily Range of XAUUSD in 2026",
+      "used_for": "altın günlük aralık",
+      "reliability": "secondary"
+    },
+    {
+      "url": "https://fxnx.com/en/analysis/xauusd-2026-12-28",
+      "title": "XAUUSD analysis 2026-12-28 (ATR %2,5)",
+      "used_for": "altın aralığı teyit",
+      "reliability": "secondary"
+    },
+    {
+      "url": "https://esma.europa.eu/press-news/esma-news/esma-agrees-prohibit-binary-options-and-restrict-CFDS-protect-retail-investors",
+      "title": "ESMA agrees to prohibit binary options and restrict CFDs",
+      "used_for": "%74–89 ve kaldıraç sınırları",
+      "reliability": "primary"
+    },
+    {
+      "url": "https://www.ebc.com/forex/larry-hite-1-percent-risk-rule",
+      "title": "Larry Hite's 1% Risk Rule",
+      "used_for": "%1 kuralı",
+      "reliability": "secondary"
+    },
+    {
+      "url": "https://crosstrade.io/learn/risk-management/one-percent-rule",
+      "title": "One percent rule",
+      "used_for": "risk tanımı (stop'taki kayıp)",
+      "reliability": "secondary"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Bill_Hwang",
+      "title": "Bill Hwang",
+      "used_for": "20 milyar dolar kayıp, süre",
+      "reliability": "secondary"
+    },
+    {
+      "url": "https://www.bloomberg.com/features/2024-bill-hwang-archegos-collapse-timeline/",
+      "title": "Bill Hwang / Archegos collapse timeline",
+      "used_for": "teminat çağrıları, Mart 2021",
+      "reliability": "secondary"
+    }
+  ],
+  "research_summary": "1:100 kaldıraçta %1 ters hareket teminatın tamamına eşittir ve altın 2026'da günde ortalama %2'den fazla oynadı. Aynı sayı (%1) işlem başı risk kuralı olarak çözümü de veriyor; video bu simetri üzerine kurulur.",
+  "metadata": {
+    "reference_analysis": "17 referans video analiz edildi (15 referans + kullanıcının 2 videosu). Hedef: 30–40 sn, tek zemin + tek vurgu rengi, ekranda en fazla 5 kelime, nesneden doğan 3–4 farklı geçiş, en güçlü bilgi sonda, tek çağrı.",
+    "structure_formula": [
+      "dikkat çek",
+      "söz ver",
+      "1. bilgi",
+      "merak uyandır",
+      "2. bilgi",
+      "yeniden merak",
+      "en güçlü bilgi",
+      "harekete geçir"
+    ],
+    "tiktok_account": {
+      "handle": "@scalperresss",
+      "checked": "2027-01-01",
+      "followers": 1556,
+      "likes": 5900,
+      "videos_total": 48,
+      "videos_read": 44,
+      "views_total_read": 113495,
+      "views_median": 609,
+      "caption_language": "Türkmence",
+      "top": [
+        {
+          "views": 12600,
+          "caption": "ICT-ni türkmençe, noldan, mugt öwredýän",
+          "seconds": 103
+        },
+        {
+          "views": 8895,
+          "caption": "10 müň dollary 1 ýylda 1 milliondan geçiren adam",
+          "seconds": 66
+        },
+        {
+          "views": 8085,
+          "caption": "400$ → 200.000.000$",
+          "seconds": 97
+        },
+        {
+          "views": 5930,
+          "caption": "Bir gijede pulunyň ýarysyny ýitiren adam",
+          "seconds": 115
+        }
+      ],
+      "findings": [
+        "Kişi + çok büyük sayı kancalı hikâyeler 5,9–8,9 bin izlenme aldı",
+        "Aralık ayındaki haber/genel konular 400–950 izlenmede kaldı",
+        "En iyi videolar 66–115 sn; kısalık tek başına belirleyici değil",
+        "Ağustos'taki 27,9 bin ve 19,1 bin izlenen kısa videolarda beğeni oranı %0,2–0,4"
+      ]
+    }
+  }
+}

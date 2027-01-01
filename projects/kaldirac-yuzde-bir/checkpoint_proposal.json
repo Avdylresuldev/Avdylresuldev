@@ -1,0 +1,353 @@
+{
+  "version": "1.0",
+  "project_id": "kaldirac-yuzde-bir",
+  "pipeline_type": "animation",
+  "stage": "proposal",
+  "status": "awaiting_human",
+  "timestamp": "2027-01-01T03:56:14.528617+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": true,
+  "human_approved": false,
+  "artifacts": {
+    "proposal_packet": {
+      "version": "1.0",
+      "concept_options": [
+        {
+          "id": "A",
+          "title": "Kald\u0131ra\u00e7: Y\u00fczde 1",
+          "hook": "Y\u00fcz dolar\u0131nla on bin dolarl\u0131k i\u015flem a\u00e7t\u0131r\u0131yorlar.",
+          "narrative_structure": "problem_solution",
+          "visual_approach": "Kinetik tipografi + tek bir kald\u0131ra\u00e7/tahterevalli motifi; k\u0131r\u0131k beyaz zemin, tek vurgu rengi, dev '%1'; ge\u00e7i\u015fler kald\u0131ra\u00e7 kolundan ve y\u00fczde i\u015faretinden do\u011far.",
+          "target_platform": "tiktok",
+          "target_audience": "Yeni ba\u015flayan T\u00fcrk\u00e7e konu\u015fan forex/alt\u0131n trader'lar\u0131",
+          "target_duration_seconds": 38,
+          "key_points": [
+            "1:100 = y\u00fcz dolar\u0131n y\u00fczle \u00e7arp\u0131lmas\u0131",
+            "Kazan\u00e7 da kay\u0131p da \u00d7100",
+            "%1 ters hareket teminat\u0131 bitirir",
+            "Alt\u0131n g\u00fcnde \u2248 %2 oynuyor",
+            "Kural: i\u015flem ba\u015f\u0131 risk en fazla %1"
+          ],
+          "cta": "Kald\u0131ra\u00e7la i\u015flem a\u00e7an arkada\u015f\u0131na g\u00f6nder",
+          "tone": "sakin, net, d\u00fcr\u00fcst",
+          "why_this_works": "Saf aritmetik, tart\u0131\u015fmal\u0131 iddia yok; kancadaki say\u0131 ile sondaki kural ayn\u0131 say\u0131 (%1) oldu\u011fu i\u00e7in \u00f6d\u00fcl g\u00fc\u00e7l\u00fc."
+        },
+        {
+          "id": "B",
+          "title": "Alt\u0131ndaki C\u00fcmle",
+          "hook": "Avrupa'da her forex reklam\u0131n\u0131n alt\u0131na bir c\u00fcmle yazmak zorunlu.",
+          "narrative_structure": "myth_busting",
+          "visual_approach": "Aray\u00fcz odakl\u0131: sahte reklam kart\u0131, b\u00fcy\u00fcte\u00e7le ince yaz\u0131ya zoom, koyu zemin + tek vurgu.",
+          "target_platform": "tiktok",
+          "target_audience": "Yeni ba\u015flayan T\u00fcrk\u00e7e konu\u015fan forex/alt\u0131n trader'lar\u0131",
+          "target_duration_seconds": 35,
+          "key_points": [
+            "ESMA: hesaplar\u0131n %74\u201389'u kaybediyor",
+            "AB s\u0131n\u0131r\u0131 1:30 / alt\u0131n 1:20",
+            "Sana sunulan 1:500"
+          ],
+          "cta": "Kaydet",
+          "tone": "sakin, net, d\u00fcr\u00fcst",
+          "why_this_works": "Yasal uyar\u0131 merak a\u00e7\u0131\u011f\u0131 yarat\u0131r; ESMA birincil kaynak."
+        },
+        {
+          "id": "C",
+          "title": "Sinyal Kanal\u0131, 35 Saniye",
+          "hook": "Sinyal kanal\u0131ndan her ay para \u00e7eken var m\u0131?",
+          "narrative_structure": "story",
+          "visual_approach": "Sohbet balonlar\u0131yla anlat\u0131m (Telegram benzeri aray\u00fcz), piyon karakterleri; en g\u00fc\u00e7l\u00fc bilgi (%40) sonda.",
+          "target_platform": "tiktok",
+          "target_audience": "Yeni ba\u015flayan T\u00fcrk\u00e7e konu\u015fan forex/alt\u0131n trader'lar\u0131",
+          "target_duration_seconds": 37,
+          "key_points": [
+            "Araba kiral\u0131k, ekran g\u00f6r\u00fcnt\u00fcs\u00fc demo",
+            "Link = her i\u015flemden pay",
+            "Kaybedince %40'a kadar\u0131 ona gidiyor"
+          ],
+          "cta": "Yoruma yaz",
+          "tone": "sakin, net, d\u00fcr\u00fcst",
+          "why_this_works": "Kullan\u0131c\u0131n\u0131n en g\u00fc\u00e7l\u00fc i\u00e7eri\u011finin k\u0131sa kurgusu; iddian\u0131n kayna\u011f\u0131 kullan\u0131c\u0131dan teyit edilmeli."
+        },
+        {
+          "id": "D",
+          "title": "20 Milyar Dolar ve Y\u00fczde 1",
+          "hook": "Bu adam yirmi milyar dolar\u0131 birka\u00e7 g\u00fcnde kaybetti.",
+          "narrative_structure": "story",
+          "visual_approach": "A konseptinin g\u00f6rsel dili (kinetik tipografi, kald\u0131ra\u00e7 motifi, dev %1) + a\u00e7\u0131l\u0131\u015fta s\u0131f\u0131ra d\u00fc\u015fen saya\u00e7; ger\u00e7ek foto\u011fraf yok, siluet/piyon.",
+          "target_platform": "tiktok",
+          "target_audience": "Yeni ba\u015flayan trader'lar (TikTok kitlesi T\u00fcrkmence)",
+          "target_duration_seconds": 45,
+          "key_points": [
+            "Bill Hwang 2021'de ~20 milyar dolar kaybetti",
+            "Sebep: kald\u0131ra\u00e7 ve teminat \u00e7a\u011fr\u0131lar\u0131",
+            "Sana sunulan: 100 kat",
+            "%1 ters hareket yeter; alt\u0131n g\u00fcnde \u2248 %2 oynuyor",
+            "Kural: i\u015flem ba\u015f\u0131 risk en fazla %1"
+          ],
+          "cta": "Kald\u0131ra\u00e7la i\u015flem a\u00e7an arkada\u015f\u0131na g\u00f6nder",
+          "tone": "sakin, net, d\u00fcr\u00fcst",
+          "why_this_works": "Hesab\u0131n kendi verisi: ki\u015fi + b\u00fcy\u00fck say\u0131 kancal\u0131 hik\u00e2yeler 5,9\u20138,9 bin izlenme al\u0131rken haber/genel konular 400\u2013950'de kald\u0131. A'n\u0131n do\u011frulanm\u0131\u015f i\u00e7eri\u011fi korunur."
+        }
+      ],
+      "selected_concept": {
+        "concept_id": "D",
+        "rationale": "TikTok hesap verisine g\u00f6re kanca, hesab\u0131n en iyi \u00e7al\u0131\u015fan kal\u0131b\u0131na (ki\u015fi + b\u00fcy\u00fck say\u0131) \u00e7evrildi; g\u00f6vde ve \u00f6d\u00fcl A konseptinden. Kullan\u0131c\u0131 onay\u0131 bekleniyor.",
+        "modifications": [
+          "Kanca A'dan D'ye de\u011fi\u015fti",
+          "S\u00fcre 38 \u2192 ~45 sn"
+        ]
+      },
+      "production_plan": {
+        "pipeline": "animation",
+        "renderer_family": "animation-first",
+        "render_runtime": "hyperframes",
+        "composition_mode": "atelier",
+        "delivery_promise": {
+          "promise_type": "motion_led",
+          "motion_required": true,
+          "tone_mode": "sakin-net e\u011fitim",
+          "quality_floor": "presentable"
+        },
+        "stages": [
+          {
+            "stage": "script",
+            "tools": [],
+            "approach": "8 ad\u0131ml\u0131 form\u00fcl, 100 kelime, ~45 sn; seslendirmeyi kullan\u0131c\u0131 kaydedecek."
+          },
+          {
+            "stage": "scene_plan",
+            "tools": [
+              {
+                "tool_name": "transcriber",
+                "role": "Kullan\u0131c\u0131n\u0131n ses kayd\u0131ndan kelime zamanlamas\u0131",
+                "available": true
+              }
+            ],
+            "approach": "Sahne s\u00fcreleri kullan\u0131c\u0131n\u0131n ses kayd\u0131na g\u00f6re kilitlenir; ekranda en fazla 5 kelime."
+          },
+          {
+            "stage": "assets",
+            "tools": [
+              {
+                "tool_name": "pixabay_music",
+                "role": "Telifsiz fon m\u00fczi\u011fi (iste\u011fe ba\u011fl\u0131)",
+                "available": true
+              }
+            ],
+            "approach": "G\u00f6rseller kodla \u00e7izilir (SVG/CSS); \u00fcretilmi\u015f g\u00f6rsel yok."
+          },
+          {
+            "stage": "compose",
+            "tools": [
+              {
+                "tool_name": "video_compose",
+                "role": "HyperFrames render 1080\u00d71920",
+                "available": true
+              },
+              {
+                "tool_name": "audio_mixer",
+                "role": "Ses + m\u00fczik miksi",
+                "available": true
+              }
+            ],
+            "approach": "1080\u00d71920, 30 fps; ses \u221214/\u221215 LUFS."
+          }
+        ],
+        "quality_tradeoffs": [
+          {
+            "tradeoff": "Remotion bu ortamda kurulu de\u011fil (node_modules yok); yaln\u0131zca HyperFrames ve FFmpeg haz\u0131r.",
+            "recommendation": "HyperFrames ile ilerle; kinetik tipografiye uygun."
+          },
+          {
+            "tradeoff": "Atelier (elle yaz\u0131lm\u0131\u015f) kompozisyon \u015fablona g\u00f6re daha fazla iterasyon ister.",
+            "recommendation": "Tek par\u00e7a vitrin videosu oldu\u011fu i\u00e7in atelier."
+          }
+        ],
+        "alternative_paths": [
+          {
+            "description": "Remotion kurulup (npm install) \u00f6nceki React sahneleri yeniden kullan\u0131l\u0131r",
+            "total_cost_usd": 0,
+            "quality_level": "standard"
+          },
+          {
+            "description": "\u015eablon (templated) HyperFrames bloklar\u0131 ile h\u0131zl\u0131 taslak",
+            "total_cost_usd": 0,
+            "quality_level": "budget"
+          }
+        ],
+        "decision_log_ref": "/home/user/Avdylresuldev/projects/kaldirac-yuzde-bir/decision_log.json"
+      },
+      "cost_estimate": {
+        "total_estimated_usd": 0.0,
+        "budget_cap_usd": 2.0,
+        "budget_verdict": "within_budget",
+        "line_items": [
+          {
+            "tool": "kullan\u0131c\u0131 ses kayd\u0131",
+            "operation": "Seslendirme (TTS yok; 0/13 TTS sa\u011flay\u0131c\u0131 yap\u0131land\u0131r\u0131lm\u0131\u015f)",
+            "estimated_usd": 0.0
+          },
+          {
+            "tool": "video_compose (hyperframes)",
+            "operation": "Yerel render",
+            "estimated_usd": 0.0
+          },
+          {
+            "tool": "pixabay_music",
+            "operation": "Telifsiz m\u00fczik arama/indirme (iste\u011fe ba\u011fl\u0131)",
+            "estimated_usd": 0.0
+          }
+        ]
+      },
+      "approval": {
+        "status": "pending",
+        "user_notes": "Kullan\u0131c\u0131 konu se\u00e7imini ajana b\u0131rakt\u0131 ve metni istedi; konsept + metin onay\u0131 ses kayd\u0131 g\u00f6nderilince kesinle\u015fir."
+      },
+      "metadata": {
+        "narration_draft": [
+          {
+            "step": "1 Dikkat \u00e7ek",
+            "text": "Bu adam yirmi milyar dolar\u0131 birka\u00e7 g\u00fcnde kaybetti.",
+            "on_screen": "$20.000.000.000 \u2192 0"
+          },
+          {
+            "step": "2 S\u00f6z ver",
+            "text": "Onu bat\u0131ran \u015fey \u015fu an senin hesab\u0131nda da var. Sonunda tek bir say\u0131 verece\u011fim.",
+            "on_screen": "Sonunda: tek bir say\u0131"
+          },
+          {
+            "step": "3 Birinci bilgi",
+            "text": "Ad\u0131 Bill Hwang. Y\u0131l iki bin yirmi bir. Kendi paras\u0131ndan kat kat b\u00fcy\u00fck i\u015flemler a\u00e7m\u0131\u015ft\u0131.",
+            "on_screen": "Bill Hwang \u00b7 2021"
+          },
+          {
+            "step": "4 Merak",
+            "text": "Ama as\u0131l mesele o de\u011fil.",
+            "on_screen": "As\u0131l mesele o de\u011fil"
+          },
+          {
+            "step": "5 \u0130kinci bilgi",
+            "text": "Buna kald\u0131ra\u00e7 deniyor. Kazanc\u0131 da b\u00fcy\u00fct\u00fcr, kayb\u0131 da.",
+            "on_screen": "Kald\u0131ra\u00e7"
+          },
+          {
+            "step": "6 Yeniden merak",
+            "text": "Peki sana ka\u00e7 kat veriyorlar?",
+            "on_screen": "Sana: ka\u00e7 kat?"
+          },
+          {
+            "step": "7 En g\u00fc\u00e7l\u00fc bilgi",
+            "text": "Y\u00fcz kat. Y\u00fcz dolar\u0131nla on bin dolarl\u0131k i\u015flem a\u00e7arsan, fiyat\u0131n y\u00fczde bir ters gitmesi yeter: paran biter.",
+            "on_screen": "\u00d7100 \u00b7 \u2212%1 = $0",
+            "footnote": "Ger\u00e7ekte platform daha erken kapat\u0131r (stop-out)."
+          },
+          {
+            "step": "7 En g\u00fc\u00e7l\u00fc bilgi",
+            "text": "Alt\u0131n, s\u0131radan bir g\u00fcnde bunun iki kat\u0131 oynuyor.",
+            "on_screen": "Alt\u0131n: g\u00fcnde \u2248 %2",
+            "footnote": "2026 g\u00fcnl\u00fck ortalama aral\u0131k %2,2\u20132,6"
+          },
+          {
+            "step": "8 Harekete ge\u00e7ir",
+            "text": "O say\u0131: y\u00fczde bir. Tek i\u015flemde hesab\u0131n\u0131n en fazla y\u00fczde birini riske at. Kald\u0131ra\u00e7la i\u015flem a\u00e7an arkada\u015f\u0131na g\u00f6nder.",
+            "on_screen": "%1",
+            "footnote": "Yat\u0131r\u0131m tavsiyesi de\u011fildir."
+          },
+          {
+            "step": "\u0130mza",
+            "text": "Ben Scalperresss.",
+            "on_screen": "Scalperresss"
+          }
+        ],
+        "narration_word_count": 100,
+        "music_options_pending": [
+          "Pixabay'den telifsiz par\u00e7a",
+          "Kullan\u0131c\u0131n\u0131n kendi par\u00e7as\u0131 (music_library/)",
+          "M\u00fcziksiz, yaln\u0131zca efekt"
+        ],
+        "provider_comparison": [
+          {
+            "capability": "seslendirme",
+            "options": [
+              {
+                "name": "kullan\u0131c\u0131 kayd\u0131",
+                "cost_usd": 0,
+                "available": true
+              },
+              {
+                "name": "TTS",
+                "cost_usd": null,
+                "available": false,
+                "note": "0/13 yap\u0131land\u0131r\u0131lm\u0131\u015f"
+              }
+            ]
+          },
+          {
+            "capability": "m\u00fczik",
+            "options": [
+              {
+                "name": "pixabay_music",
+                "cost_usd": 0,
+                "available": true
+              },
+              {
+                "name": "m\u00fczik \u00fcretimi",
+                "cost_usd": null,
+                "available": false,
+                "note": "0/5 yap\u0131land\u0131r\u0131lm\u0131\u015f"
+              }
+            ]
+          }
+        ],
+        "language_pending": "T\u00fcrk\u00e7e metin haz\u0131r; TikTok kitlesi T\u00fcrkmence oldu\u011fu i\u00e7in T\u00fcrkmence taslak da sunuldu. Dil karar\u0131 kullan\u0131c\u0131da."
+      }
+    },
+    "decision_log": {
+      "version": "1.0",
+      "project_id": "kaldirac-yuzde-bir",
+      "decisions": [
+        {
+          "decision_id": "d006",
+          "stage": "proposal",
+          "category": "concept_selection",
+          "subject": "Video konsepti",
+          "options_considered": [
+            {
+              "option_id": "D",
+              "label": "20 Milyar Dolar ve Y\u00fczde 1",
+              "score": 0.9,
+              "reason": "Hesab\u0131n en iyi \u00e7al\u0131\u015fan kanca kal\u0131b\u0131 + do\u011frulanm\u0131\u015f i\u00e7erik"
+            },
+            {
+              "option_id": "A",
+              "label": "Kald\u0131ra\u00e7: Y\u00fczde 1",
+              "score": 0.7,
+              "reason": "Do\u011frulanabilir ama kanca soyut",
+              "rejected_because": "TikTok verisi g\u00f6r\u00fcl\u00fcnce de\u011fi\u015ftirildi: soyut/genel konular hesapta 400\u2013950 izlenmede kal\u0131yor"
+            },
+            {
+              "option_id": "B",
+              "label": "Alt\u0131ndaki C\u00fcmle",
+              "score": 0.6,
+              "reason": "ESMA kural\u0131n\u0131n 2027 durumu do\u011frulanmad\u0131"
+            },
+            {
+              "option_id": "C",
+              "label": "Sinyal Kanal\u0131, 35 Saniye",
+              "score": 0.6,
+              "reason": "\u0130ddian\u0131n kayna\u011f\u0131 kullan\u0131c\u0131da"
+            }
+          ],
+          "selected": "D",
+          "reason": "TikTok hesab\u0131 incelendi; ki\u015fi + b\u00fcy\u00fck say\u0131 kancas\u0131 hesapta 5,9\u20138,9 bin izlenme al\u0131yor. Onay bekleniyor.",
+          "user_visible": true,
+          "user_approved": false
+        }
+      ]
+    }
+  },
+  "cost_snapshot": {
+    "estimated_total_usd": 0.0,
+    "spent_usd": 0.0
+  }
+}

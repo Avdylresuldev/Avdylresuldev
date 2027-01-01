@@ -1,0 +1,273 @@
+{
+  "version": "1.0",
+  "project_id": "kaldirac-yuzde-bir",
+  "pipeline_type": "animation",
+  "stage": "research",
+  "status": "completed",
+  "timestamp": "2027-01-01T03:56:14.487635+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": false,
+  "human_approved": false,
+  "artifacts": {
+    "research_brief": {
+      "version": "1.0",
+      "topic": "Kald\u0131ra\u00e7 (1:100) ve y\u00fczde 1 kural\u0131 \u2014 40 saniyelik dikey motion-graphics video (Scalperresss, T\u00fcrk\u00e7e)",
+      "research_date": "2027-01-01",
+      "landscape": {
+        "existing_content": [
+          {
+            "title": "Margin and leverage: how a 1% move can wipe a $100 account",
+            "source": "https://gccbrokers.com/en/insights/margin-and-leverage-how-a-1-move-can-wipe-a-100-account",
+            "angle": "Say\u0131sal \u00f6rnekle uyar\u0131",
+            "what_it_covers": "1:100'de teminat\u0131n pozisyonun %1'i oldu\u011fu ve %1 ters hareketin teminat\u0131 s\u0131f\u0131rlad\u0131\u011f\u0131"
+          },
+          {
+            "title": "Margin, Leverage and Free Margin: How a Normal Trade Ends in a Stop Out",
+            "source": "https://www.mql5.com/en/blogs/post/779792",
+            "angle": "Stop-out mekani\u011fi",
+            "what_it_covers": "Margin call %100, stop-out tipik %50; pozisyonun %1'den \u00f6nce kapat\u0131lmas\u0131"
+          },
+          {
+            "title": "What Does 1:100 Leverage Mean? Why Most Traders Should Never Use It",
+            "source": "https://leverage.trading/what-is-100x-leverage",
+            "angle": "Yeni ba\u015flayana uyar\u0131",
+            "what_it_covers": "Kald\u0131rac\u0131n kazanc\u0131 ve kayb\u0131 ayn\u0131 oranda b\u00fcy\u00fctmesi; ger\u00e7ek tasfiyenin %1'den \u00f6nce gelmesi"
+          },
+          {
+            "title": "Larry Hite's 1% Risk Rule",
+            "source": "https://www.ebc.com/forex/larry-hite-1-percent-risk-rule",
+            "angle": "Pozisyon b\u00fcy\u00fckl\u00fc\u011f\u00fc kural\u0131",
+            "what_it_covers": "\u0130\u015flem ba\u015f\u0131na planlanan kayb\u0131 hesab\u0131n ~%1'i ile s\u0131n\u0131rlamak"
+          }
+        ],
+        "saturated_angles": [
+          "Uzun \u0130ngilizce blog yaz\u0131lar\u0131 ve hesap makinesi anlat\u0131mlar\u0131",
+          "Genel 'kald\u0131ra\u00e7 risklidir' uyar\u0131lar\u0131"
+        ],
+        "underserved_gaps": [
+          "'Y\u00fczde 1' say\u0131s\u0131n\u0131 hem tehlike hem kural olarak tek bir fikre ba\u011flayan k\u0131sa T\u00fcrk\u00e7e motion-graphics anlat\u0131m",
+          "Alt\u0131n\u0131n g\u00fcncel g\u00fcnl\u00fck oynakl\u0131\u011f\u0131yla somutla\u015ft\u0131r\u0131lm\u0131\u015f \u00f6rnek"
+        ]
+      },
+      "data_points": [
+        {
+          "claim": "1:100 kald\u0131ra\u00e7ta teminat pozisyonun %1'idir; %1 ters hareket yat\u0131r\u0131lan teminat\u0131n tamam\u0131na e\u015fittir.",
+          "source_url": "https://gccbrokers.com/en/insights/margin-and-leverage-how-a-1-move-can-wipe-a-100-account",
+          "source_name": "GCC Brokers",
+          "credibility": "secondary_source",
+          "surprise_factor": "surprising",
+          "usable_as": "ana bilgi (en g\u00fc\u00e7l\u00fc bilgi)"
+        },
+        {
+          "claim": "Tipik arac\u0131 kurumda margin call %100, stop-out %50 (kuruma g\u00f6re %20\u201350) teminat seviyesinde tetiklenir; pozisyon %1 hareketten \u00f6nce kapat\u0131l\u0131r.",
+          "source_url": "https://www.mql5.com/en/blogs/post/779792",
+          "source_name": "MQL5 blog",
+          "credibility": "secondary_source",
+          "surprise_factor": "notable",
+          "usable_as": "ekran dipnotu (do\u011fruluk notu)"
+        },
+        {
+          "claim": "Alt\u0131n\u0131n (XAUUSD) 2026 ortalama g\u00fcnl\u00fck aral\u0131\u011f\u0131 fiyat\u0131n %2,63'\u00fc, medyan\u0131 %2,20; 2024'te %1,38 idi.",
+          "source_url": "https://www.mql5.com/en/blogs/post/778649",
+          "source_name": "MQL5 blog (22 Ekim 2026'ya kadar veri)",
+          "credibility": "secondary_source",
+          "surprise_factor": "surprising",
+          "usable_as": "somut \u00f6rnek"
+        },
+        {
+          "claim": "ESMA analizine g\u00f6re perakende CFD hesaplar\u0131n\u0131n %74\u201389'u para kaybediyor; AB'de perakende kald\u0131ra\u00e7 \u00fcst s\u0131n\u0131r\u0131 maj\u00f6r pariteler 30:1, alt\u0131n 20:1 (2018 karar\u0131; 2027 durumu ayr\u0131ca do\u011frulanmad\u0131).",
+          "source_url": "https://esma.europa.eu/press-news/esma-news/esma-agrees-prohibit-binary-options-and-restrict-CFDS-protect-retail-investors",
+          "source_name": "ESMA",
+          "credibility": "primary_source",
+          "surprise_factor": "notable",
+          "usable_as": "alternatif konsept B"
+        },
+        {
+          "claim": "%1 kural\u0131: tek i\u015flemde planlanan kay\u0131p (stop \u00e7al\u0131\u015f\u0131rsa) hesab\u0131n yakla\u015f\u0131k %1'ini ge\u00e7mez; risk teminat de\u011fil, stop'taki kay\u0131pt\u0131r.",
+          "source_url": "https://www.ebc.com/forex/larry-hite-1-percent-risk-rule",
+          "source_name": "EBC",
+          "credibility": "secondary_source",
+          "surprise_factor": "expected",
+          "usable_as": "sonu\u00e7 / kural"
+        },
+        {
+          "claim": "Bill Hwang (Archegos) Mart 2021'de teminat \u00e7a\u011fr\u0131lar\u0131n\u0131 kar\u015f\u0131layamad\u0131 ve yakla\u015f\u0131k 20 milyar dolar kaybetti; WSJ'ye g\u00f6re yakla\u015f\u0131k 10 g\u00fcnde, baz\u0131 haberlerde iki g\u00fcnde. Metinde 'birka\u00e7 g\u00fcnde' kullan\u0131ld\u0131; kald\u0131ra\u00e7 katsay\u0131s\u0131 do\u011frulanmad\u0131\u011f\u0131 i\u00e7in say\u0131 verilmedi.",
+          "source_url": "https://en.wikipedia.org/wiki/Bill_Hwang",
+          "source_name": "Wikipedia (WSJ'ye at\u0131fla)",
+          "credibility": "secondary_source",
+          "surprise_factor": "surprising",
+          "usable_as": "kanca (ki\u015fi + b\u00fcy\u00fck say\u0131)"
+        }
+      ],
+      "audience_insights": {
+        "common_questions": [
+          "Kald\u0131ra\u00e7 nedir?",
+          "100 dolarla ne kadarl\u0131k i\u015flem a\u00e7\u0131l\u0131r?",
+          "Hesab\u0131m neden bu kadar h\u0131zl\u0131 s\u0131f\u0131rland\u0131?"
+        ],
+        "misconceptions": [
+          {
+            "myth": "Fiyat yar\u0131ya d\u00fc\u015fmeden param bitmez.",
+            "reality": "1:100 tam kald\u0131ra\u00e7ta %1 ters hareket teminat\u0131n tamam\u0131na e\u015fittir; platform daha da erken kapat\u0131r."
+          },
+          {
+            "myth": "Kald\u0131ra\u00e7 sadece kazanc\u0131 b\u00fcy\u00fct\u00fcr.",
+            "reality": "Kayb\u0131 da ayn\u0131 oranda b\u00fcy\u00fct\u00fcr."
+          }
+        ],
+        "knowledge_level": "beginner",
+        "pain_points": [
+          "Sinyal kanallar\u0131 ve h\u0131zl\u0131 kazan\u00e7 vaadi",
+          "K\u00fc\u00e7\u00fck hesapla b\u00fcy\u00fck i\u015flem a\u00e7ma iste\u011fi"
+        ]
+      },
+      "angles_discovered": [
+        {
+          "name": "Y\u00fczde 1",
+          "hook": "Y\u00fcz dolar\u0131nla on bin dolarl\u0131k i\u015flem a\u00e7t\u0131r\u0131yorlar.",
+          "type": "contrarian",
+          "why_now": "Alt\u0131n\u0131n g\u00fcnl\u00fck aral\u0131\u011f\u0131 2026'da %2'yi ge\u00e7ti; %1 ters hareket s\u0131radan bir g\u00fcn.",
+          "grounded_in": [
+            "1:100 = %1 teminat",
+            "Alt\u0131n 2026 g\u00fcnl\u00fck aral\u0131k %2,2\u20132,6",
+            "%1 risk kural\u0131"
+          ]
+        },
+        {
+          "name": "Alt\u0131ndaki c\u00fcmle",
+          "hook": "Avrupa'da her forex reklam\u0131n\u0131n alt\u0131na bir c\u00fcmle yazmak zorunlu.",
+          "type": "data_driven",
+          "why_now": "Offshore kurumlar 1:500 sunarken AB s\u0131n\u0131r\u0131 1:30.",
+          "grounded_in": [
+            "ESMA %74\u201389",
+            "ESMA 30:1 / 20:1"
+          ]
+        },
+        {
+          "name": "Sinyal kanal\u0131, 35 saniye",
+          "hook": "Sinyal kanal\u0131ndan her ay para \u00e7eken var m\u0131?",
+          "type": "narrative",
+          "why_now": "Kullan\u0131c\u0131n\u0131n 90 sn'lik videosunun en g\u00fc\u00e7l\u00fc bilgisi 35. saniyede bitiyor; k\u0131sa kurgu daha g\u00fc\u00e7l\u00fc.",
+          "grounded_in": [
+            "Referans analizi: kullan\u0131c\u0131n\u0131n kendi videosu (iddian\u0131n kayna\u011f\u0131 kullan\u0131c\u0131da)"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://gccbrokers.com/en/insights/margin-and-leverage-how-a-1-move-can-wipe-a-100-account",
+          "title": "Margin and leverage: how a 1% move can wipe a $100 account",
+          "used_for": "1:100 aritmeti\u011fi",
+          "reliability": "secondary"
+        },
+        {
+          "url": "https://www.mql5.com/en/blogs/post/779792",
+          "title": "Margin, Leverage and Free Margin: How a Normal Trade Ends in a Stop Out",
+          "used_for": "stop-out seviyeleri",
+          "reliability": "secondary"
+        },
+        {
+          "url": "https://leverage.trading/what-is-100x-leverage",
+          "title": "What Does 1:100 Leverage Mean?",
+          "used_for": "sadele\u015ftirme uyar\u0131lar\u0131",
+          "reliability": "secondary"
+        },
+        {
+          "url": "https://www.mql5.com/en/blogs/post/778649",
+          "title": "Average Daily Range of XAUUSD in 2026",
+          "used_for": "alt\u0131n g\u00fcnl\u00fck aral\u0131k",
+          "reliability": "secondary"
+        },
+        {
+          "url": "https://fxnx.com/en/analysis/xauusd-2026-12-28",
+          "title": "XAUUSD analysis 2026-12-28 (ATR %2,5)",
+          "used_for": "alt\u0131n aral\u0131\u011f\u0131 teyit",
+          "reliability": "secondary"
+        },
+        {
+          "url": "https://esma.europa.eu/press-news/esma-news/esma-agrees-prohibit-binary-options-and-restrict-CFDS-protect-retail-investors",
+          "title": "ESMA agrees to prohibit binary options and restrict CFDs",
+          "used_for": "%74\u201389 ve kald\u0131ra\u00e7 s\u0131n\u0131rlar\u0131",
+          "reliability": "primary"
+        },
+        {
+          "url": "https://www.ebc.com/forex/larry-hite-1-percent-risk-rule",
+          "title": "Larry Hite's 1% Risk Rule",
+          "used_for": "%1 kural\u0131",
+          "reliability": "secondary"
+        },
+        {
+          "url": "https://crosstrade.io/learn/risk-management/one-percent-rule",
+          "title": "One percent rule",
+          "used_for": "risk tan\u0131m\u0131 (stop'taki kay\u0131p)",
+          "reliability": "secondary"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Bill_Hwang",
+          "title": "Bill Hwang",
+          "used_for": "20 milyar dolar kay\u0131p, s\u00fcre",
+          "reliability": "secondary"
+        },
+        {
+          "url": "https://www.bloomberg.com/features/2024-bill-hwang-archegos-collapse-timeline/",
+          "title": "Bill Hwang / Archegos collapse timeline",
+          "used_for": "teminat \u00e7a\u011fr\u0131lar\u0131, Mart 2021",
+          "reliability": "secondary"
+        }
+      ],
+      "research_summary": "1:100 kald\u0131ra\u00e7ta %1 ters hareket teminat\u0131n tamam\u0131na e\u015fittir ve alt\u0131n 2026'da g\u00fcnde ortalama %2'den fazla oynad\u0131. Ayn\u0131 say\u0131 (%1) i\u015flem ba\u015f\u0131 risk kural\u0131 olarak \u00e7\u00f6z\u00fcm\u00fc de veriyor; video bu simetri \u00fczerine kurulur.",
+      "metadata": {
+        "reference_analysis": "17 referans video analiz edildi (15 referans + kullan\u0131c\u0131n\u0131n 2 videosu). Hedef: 30\u201340 sn, tek zemin + tek vurgu rengi, ekranda en fazla 5 kelime, nesneden do\u011fan 3\u20134 farkl\u0131 ge\u00e7i\u015f, en g\u00fc\u00e7l\u00fc bilgi sonda, tek \u00e7a\u011fr\u0131.",
+        "structure_formula": [
+          "dikkat \u00e7ek",
+          "s\u00f6z ver",
+          "1. bilgi",
+          "merak uyand\u0131r",
+          "2. bilgi",
+          "yeniden merak",
+          "en g\u00fc\u00e7l\u00fc bilgi",
+          "harekete ge\u00e7ir"
+        ],
+        "tiktok_account": {
+          "handle": "@scalperresss",
+          "checked": "2027-01-01",
+          "followers": 1556,
+          "likes": 5900,
+          "videos_total": 48,
+          "videos_read": 44,
+          "views_total_read": 113495,
+          "views_median": 609,
+          "caption_language": "T\u00fcrkmence",
+          "top": [
+            {
+              "views": 12600,
+              "caption": "ICT-ni t\u00fcrkmen\u00e7e, noldan, mugt \u00f6wred\u00fd\u00e4n",
+              "seconds": 103
+            },
+            {
+              "views": 8895,
+              "caption": "10 m\u00fc\u0148 dollary 1 \u00fdylda 1 milliondan ge\u00e7iren adam",
+              "seconds": 66
+            },
+            {
+              "views": 8085,
+              "caption": "400$ \u2192 200.000.000$",
+              "seconds": 97
+            },
+            {
+              "views": 5930,
+              "caption": "Bir gijede puluny\u0148 \u00fdarysyny \u00fditiren adam",
+              "seconds": 115
+            }
+          ],
+          "findings": [
+            "Ki\u015fi + \u00e7ok b\u00fcy\u00fck say\u0131 kancal\u0131 hik\u00e2yeler 5,9\u20138,9 bin izlenme ald\u0131",
+            "Aral\u0131k ay\u0131ndaki haber/genel konular 400\u2013950 izlenmede kald\u0131",
+            "En iyi videolar 66\u2013115 sn; k\u0131sal\u0131k tek ba\u015f\u0131na belirleyici de\u011fil",
+            "A\u011fustos'taki 27,9 bin ve 19,1 bin izlenen k\u0131sa videolarda be\u011feni oran\u0131 %0,2\u20130,4"
+          ]
+        }
+      }
+    }
+  }
+}

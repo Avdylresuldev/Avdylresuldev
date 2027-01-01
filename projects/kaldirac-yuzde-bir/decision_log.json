@@ -1,0 +1,175 @@
+{
+  "version": "1.0",
+  "project_id": "kaldirac-yuzde-bir",
+  "decisions": [
+    {
+      "decision_id": "d001",
+      "stage": "proposal",
+      "category": "pipeline_selection",
+      "subject": "Pipeline",
+      "options_considered": [
+        {
+          "option_id": "animation",
+          "label": "animation",
+          "score": 0.9,
+          "reason": "Motion-graphics ve kinetik tipografi odakl\u0131"
+        },
+        {
+          "option_id": "animated-explainer",
+          "label": "animated-explainer",
+          "score": 0.5,
+          "reason": "\u00dcretilmi\u015f g\u00f6rsel + TTS a\u011f\u0131rl\u0131kl\u0131; burada ikisi de yok"
+        }
+      ],
+      "selected": "animation",
+      "reason": "Kullan\u0131c\u0131 motion-graphics tarz\u0131 istedi; g\u00f6rseller kodla \u00e7izilecek.",
+      "user_visible": true
+    },
+    {
+      "decision_id": "d002",
+      "stage": "proposal",
+      "category": "concept_selection",
+      "subject": "Video konsepti",
+      "options_considered": [
+        {
+          "option_id": "A",
+          "label": "Kald\u0131ra\u00e7: Y\u00fczde 1",
+          "score": 0.85,
+          "reason": "Do\u011frulanabilir aritmetik, tek say\u0131 motifi"
+        },
+        {
+          "option_id": "B",
+          "label": "Alt\u0131ndaki C\u00fcmle",
+          "score": 0.7,
+          "reason": "G\u00fc\u00e7l\u00fc kanca; ESMA kural\u0131n\u0131n 2027 durumu do\u011frulanmad\u0131"
+        },
+        {
+          "option_id": "C",
+          "label": "Sinyal Kanal\u0131, 35 Saniye",
+          "score": 0.65,
+          "reason": "G\u00fc\u00e7l\u00fc i\u00e7erik; %40 iddias\u0131n\u0131n kayna\u011f\u0131 kullan\u0131c\u0131da"
+        }
+      ],
+      "selected": "A",
+      "reason": "Kullan\u0131c\u0131 se\u00e7imi ajana b\u0131rakt\u0131; onay bekleniyor.",
+      "user_visible": true,
+      "user_approved": false
+    },
+    {
+      "decision_id": "d003",
+      "stage": "proposal",
+      "category": "render_runtime_selection",
+      "subject": "Kompozisyon motoru",
+      "options_considered": [
+        {
+          "option_id": "hyperframes",
+          "label": "HyperFrames (HTML/CSS/GSAP)",
+          "score": 0.85,
+          "reason": "Kinetik tipografi ve aray\u00fcz benzeri hareket i\u00e7in do\u011fal; kurulu"
+        },
+        {
+          "option_id": "remotion",
+          "label": "Remotion (React)",
+          "score": 0.4,
+          "reason": "\u00d6nceki Scalperresss sahneleri React'te; kelime d\u00fczeyi altyaz\u0131 g\u00fc\u00e7l\u00fc",
+          "rejected_because": "runtime not available on this machine (node_modules kurulu de\u011fil)"
+        },
+        {
+          "option_id": "ffmpeg",
+          "label": "FFmpeg",
+          "score": 0.1,
+          "reason": "Yaln\u0131zca kesme/birle\u015ftirme; hareketli grafik i\u00e7in uygun de\u011fil"
+        }
+      ],
+      "selected": "hyperframes",
+      "reason": "Bu ortamda tek haz\u0131r hareketli-grafik motoru; brief'e de uygun. Kullan\u0131c\u0131 isterse Remotion kurulabilir.",
+      "user_visible": true,
+      "user_approved": false
+    },
+    {
+      "decision_id": "d004",
+      "stage": "proposal",
+      "category": "composition_mode",
+      "subject": "Yaz\u0131m modu",
+      "options_considered": [
+        {
+          "option_id": "atelier",
+          "label": "Atelier (elle yaz\u0131lm\u0131\u015f)",
+          "score": 0.8,
+          "reason": "Tekil vitrin videosu; referanslardaki \u00f6zg\u00fcn dil"
+        },
+        {
+          "option_id": "templated",
+          "label": "\u015eablon",
+          "score": 0.4,
+          "reason": "H\u0131zl\u0131 ama birbirine benzeyen g\u00f6r\u00fcn\u00fcm"
+        }
+      ],
+      "selected": "atelier",
+      "reason": "\u00d6nceki videolardaki tekrar eden g\u00f6r\u00fcn\u00fcmden \u00e7\u0131kmak i\u00e7in.",
+      "user_visible": true,
+      "user_approved": false
+    },
+    {
+      "decision_id": "d005",
+      "stage": "proposal",
+      "category": "voice_selection",
+      "subject": "Seslendirme kayna\u011f\u0131",
+      "options_considered": [
+        {
+          "option_id": "user_recording",
+          "label": "Kullan\u0131c\u0131n\u0131n kendi ses kayd\u0131",
+          "score": 0.95,
+          "reason": "Kullan\u0131c\u0131 a\u00e7\u0131k\u00e7a kendisi g\u00f6nderece\u011fini s\u00f6yledi"
+        },
+        {
+          "option_id": "tts",
+          "label": "TTS",
+          "score": 0.0,
+          "reason": "0/13 sa\u011flay\u0131c\u0131 yap\u0131land\u0131r\u0131lm\u0131\u015f"
+        }
+      ],
+      "selected": "user_recording",
+      "reason": "Kullan\u0131c\u0131 talimat\u0131.",
+      "user_visible": true,
+      "user_approved": true
+    },
+    {
+      "decision_id": "d006",
+      "stage": "proposal",
+      "category": "concept_selection",
+      "subject": "Video konsepti",
+      "options_considered": [
+        {
+          "option_id": "D",
+          "label": "20 Milyar Dolar ve Y\u00fczde 1",
+          "score": 0.9,
+          "reason": "Hesab\u0131n en iyi \u00e7al\u0131\u015fan kanca kal\u0131b\u0131 + do\u011frulanm\u0131\u015f i\u00e7erik"
+        },
+        {
+          "option_id": "A",
+          "label": "Kald\u0131ra\u00e7: Y\u00fczde 1",
+          "score": 0.7,
+          "reason": "Do\u011frulanabilir ama kanca soyut",
+          "rejected_because": "TikTok verisi g\u00f6r\u00fcl\u00fcnce de\u011fi\u015ftirildi: soyut/genel konular hesapta 400\u2013950 izlenmede kal\u0131yor"
+        },
+        {
+          "option_id": "B",
+          "label": "Alt\u0131ndaki C\u00fcmle",
+          "score": 0.6,
+          "reason": "ESMA kural\u0131n\u0131n 2027 durumu do\u011frulanmad\u0131"
+        },
+        {
+          "option_id": "C",
+          "label": "Sinyal Kanal\u0131, 35 Saniye",
+          "score": 0.6,
+          "reason": "\u0130ddian\u0131n kayna\u011f\u0131 kullan\u0131c\u0131da"
+        }
+      ],
+      "selected": "D",
+      "reason": "TikTok hesab\u0131 incelendi; ki\u015fi + b\u00fcy\u00fck say\u0131 kancas\u0131 hesapta 5,9\u20138,9 bin izlenme al\u0131yor. Onay bekleniyor.",
+      "user_visible": true,
+      "user_approved": false
+    }
+  ]
+}
