@@ -4,7 +4,7 @@
   "pipeline_type": "animation",
   "stage": "proposal",
   "status": "awaiting_human",
-  "timestamp": "2027-01-01T03:56:14.528617+00:00",
+  "timestamp": "2027-01-01T04:29:10.645456+00:00",
   "checkpoint_policy": "guided",
   "human_approval_required": true,
   "human_approved": false,
@@ -200,8 +200,8 @@
         ]
       },
       "approval": {
-        "status": "pending",
-        "user_notes": "Kullan\u0131c\u0131 konu se\u00e7imini ajana b\u0131rakt\u0131 ve metni istedi; konsept + metin onay\u0131 ses kayd\u0131 g\u00f6nderilince kesinle\u015fir."
+        "status": "rejected",
+        "user_notes": "Kullan\u0131c\u0131 konuyu reddetti (2027-01-01): 'Bu konu de\u011fil, ba\u015fka konu bulal\u0131m.' Yeni konu kullan\u0131c\u0131yla birlikte se\u00e7ilecek."
       },
       "metadata": {
         "narration_draft": [
@@ -307,7 +307,7 @@
       "project_id": "kaldirac-yuzde-bir",
       "decisions": [
         {
-          "decision_id": "d006",
+          "decision_id": "d007",
           "stage": "proposal",
           "category": "concept_selection",
           "subject": "Video konsepti",
@@ -315,33 +315,21 @@
             {
               "option_id": "D",
               "label": "20 Milyar Dolar ve Y\u00fczde 1",
-              "score": 0.9,
-              "reason": "Hesab\u0131n en iyi \u00e7al\u0131\u015fan kanca kal\u0131b\u0131 + do\u011frulanm\u0131\u015f i\u00e7erik"
+              "score": 0.0,
+              "reason": "Kullan\u0131c\u0131 reddetti",
+              "rejected_because": "Kullan\u0131c\u0131: 'Bu konu de\u011fil, ba\u015fka konu bulal\u0131m.'"
             },
             {
-              "option_id": "A",
-              "label": "Kald\u0131ra\u00e7: Y\u00fczde 1",
-              "score": 0.7,
-              "reason": "Do\u011frulanabilir ama kanca soyut",
-              "rejected_because": "TikTok verisi g\u00f6r\u00fcl\u00fcnce de\u011fi\u015ftirildi: soyut/genel konular hesapta 400\u2013950 izlenmede kal\u0131yor"
-            },
-            {
-              "option_id": "B",
-              "label": "Alt\u0131ndaki C\u00fcmle",
-              "score": 0.6,
-              "reason": "ESMA kural\u0131n\u0131n 2027 durumu do\u011frulanmad\u0131"
-            },
-            {
-              "option_id": "C",
-              "label": "Sinyal Kanal\u0131, 35 Saniye",
-              "score": 0.6,
-              "reason": "\u0130ddian\u0131n kayna\u011f\u0131 kullan\u0131c\u0131da"
+              "option_id": "yeni",
+              "label": "Yeni konu (kullan\u0131c\u0131yla se\u00e7ilecek)",
+              "score": 1.0,
+              "reason": "Kullan\u0131c\u0131 ba\u015fka konu istedi"
             }
           ],
-          "selected": "D",
-          "reason": "TikTok hesab\u0131 incelendi; ki\u015fi + b\u00fcy\u00fck say\u0131 kancas\u0131 hesapta 5,9\u20138,9 bin izlenme al\u0131yor. Onay bekleniyor.",
+          "selected": "yeni",
+          "reason": "Kald\u0131ra\u00e7 konusu kullan\u0131c\u0131 taraf\u0131ndan reddedildi; yeni konu se\u00e7imi bekleniyor.",
           "user_visible": true,
-          "user_approved": false
+          "user_approved": true
         }
       ]
     }

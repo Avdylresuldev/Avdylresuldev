@@ -188,8 +188,8 @@
     ]
   },
   "approval": {
-    "status": "pending",
-    "user_notes": "Kullanıcı konu seçimini ajana bıraktı ve metni istedi; konsept + metin onayı ses kaydı gönderilince kesinleşir."
+    "status": "rejected",
+    "user_notes": "Kullanıcı konuyu reddetti (2027-01-01): 'Bu konu değil, başka konu bulalım.' Yeni konu kullanıcıyla birlikte seçilecek."
   },
   "metadata": {
     "narration_draft": [

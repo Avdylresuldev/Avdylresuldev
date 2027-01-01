@@ -170,6 +170,31 @@
       "reason": "TikTok hesab\u0131 incelendi; ki\u015fi + b\u00fcy\u00fck say\u0131 kancas\u0131 hesapta 5,9\u20138,9 bin izlenme al\u0131yor. Onay bekleniyor.",
       "user_visible": true,
       "user_approved": false
+    },
+    {
+      "decision_id": "d007",
+      "stage": "proposal",
+      "category": "concept_selection",
+      "subject": "Video konsepti",
+      "options_considered": [
+        {
+          "option_id": "D",
+          "label": "20 Milyar Dolar ve Y\u00fczde 1",
+          "score": 0.0,
+          "reason": "Kullan\u0131c\u0131 reddetti",
+          "rejected_because": "Kullan\u0131c\u0131: 'Bu konu de\u011fil, ba\u015fka konu bulal\u0131m.'"
+        },
+        {
+          "option_id": "yeni",
+          "label": "Yeni konu (kullan\u0131c\u0131yla se\u00e7ilecek)",
+          "score": 1.0,
+          "reason": "Kullan\u0131c\u0131 ba\u015fka konu istedi"
+        }
+      ],
+      "selected": "yeni",
+      "reason": "Kald\u0131ra\u00e7 konusu kullan\u0131c\u0131 taraf\u0131ndan reddedildi; yeni konu se\u00e7imi bekleniyor.",
+      "user_visible": true,
+      "user_approved": true
     }
   ]
 }
