@@ -1,0 +1,246 @@
+{
+  "version": "1.0",
+  "concept_options": [
+    {
+      "id": "A",
+      "title": "Tek grafik",
+      "hook": "Baha stopuňy alýar. Yzyndan edil seniň diýen tarapyňa gidýär.",
+      "narrative_structure": "problem_solution",
+      "visual_approach": "Bütün video tek bir mum grafiği üzerinde geçer; kamera grafik boyunca kayar. Koyu zemin + tek vurgu (altın), kırmızı yalnızca stop etiketleri. Geçişler kamera hareketi ve fitilden doğar; halka geçişi yok.",
+      "target_platform": "tiktok",
+      "target_audience": "Türkmence konuşan yeni başlayan trader'lar",
+      "target_duration_seconds": 60,
+      "tone": "sakin, net, dürüst",
+      "cta": "Stopuny iň köp aldyrýan dostuňa ugrat",
+      "why_this_works": "Konu zaten bir grafik olayı; tek tuval referanslardaki sürekli kamera diline ve 'tek zemin, tek vurgu' kuralına oturuyor."
+    },
+    {
+      "id": "B",
+      "title": "Sohbet",
+      "hook": "\"Ýene stopumy aldylar!\"",
+      "narrative_structure": "myth_busting",
+      "visual_approach": "Mesajlaşma arayüzü: trader ile 'bazar' arasında sohbet balonları; grafik küçük kartlarda.",
+      "target_platform": "tiktok",
+      "target_audience": "Türkmence konuşan yeni başlayan trader'lar",
+      "target_duration_seconds": 60,
+      "tone": "sakin, net, dürüst",
+      "cta": "Stopuny iň köp aldyrýan dostuňa ugrat",
+      "why_this_works": "Sahte arayüz 8 referansta hikâyeyi taşıyordu; efsane düzeltmeye uygun."
+    },
+    {
+      "id": "C",
+      "title": "Uly balyk",
+      "hook": "Uly balyga köp kiçi balyk gerek.",
+      "narrative_structure": "analogy",
+      "visual_approach": "Benzetme: büyük balık ve küçük balık sürüsü; çizim ağırlıklı, grafik sonda.",
+      "target_platform": "tiktok",
+      "target_audience": "Türkmence konuşan yeni başlayan trader'lar",
+      "target_duration_seconds": 60,
+      "tone": "sakin, net, dürüst",
+      "cta": "Stopuny iň köp aldyrýan dostuňa ugrat",
+      "why_this_works": "Kavramı trading bilmeyene de anlatır; ancak ICT eğitimi vaadinden uzaklaşır."
+    }
+  ],
+  "selected_concept": {
+    "concept_id": "A",
+    "rationale": "Konuyu ('Stop'un neden hep patlıyor?') ve dili (Türkmence) kullanıcı seçti. Görsel yaklaşım A ajan önerisi; onay bekleniyor."
+  },
+  "production_plan": {
+    "pipeline": "animation",
+    "renderer_family": "animation-first",
+    "render_runtime": "hyperframes",
+    "composition_mode": "atelier",
+    "delivery_promise": {
+      "promise_type": "motion_led",
+      "motion_required": true,
+      "tone_mode": "sakin-net eğitim",
+      "quality_floor": "presentable"
+    },
+    "stages": [
+      {
+        "stage": "script",
+        "tools": [],
+        "approach": "8 adımlı formül, 124 kelime, ~60 sn, Türkmence; seslendirmeyi kullanıcı kaydedecek."
+      },
+      {
+        "stage": "scene_plan",
+        "tools": [
+          {
+            "tool_name": "transcriber",
+            "role": "Ses kaydından kelime zamanlaması",
+            "available": true
+          }
+        ],
+        "approach": "Sahneler ses kaydına göre kilitlenir; ekranda en fazla 5 kelime; tek grafik tuvali."
+      },
+      {
+        "stage": "assets",
+        "tools": [
+          {
+            "tool_name": "pixabay_music",
+            "role": "Telifsiz fon müziği (isteğe bağlı)",
+            "available": true
+          }
+        ],
+        "approach": "Görseller kodla çizilir (SVG/CSS); üretilmiş görsel yok."
+      },
+      {
+        "stage": "compose",
+        "tools": [
+          {
+            "tool_name": "video_compose",
+            "role": "HyperFrames render 1080×1920",
+            "available": true
+          },
+          {
+            "tool_name": "audio_mixer",
+            "role": "Ses + müzik miksi",
+            "available": true
+          }
+        ],
+        "approach": "1080×1920, 30 fps; ses yaklaşık −14 LUFS."
+      }
+    ],
+    "quality_tradeoffs": [
+      {
+        "tradeoff": "Remotion bu ortamda kurulu değil; yalnızca HyperFrames ve FFmpeg hazır.",
+        "recommendation": "HyperFrames ile ilerle."
+      },
+      {
+        "tradeoff": "Atelier kompozisyon şablona göre daha fazla iterasyon ister.",
+        "recommendation": "Önceki videolardaki tekrar eden görünümden çıkmak için atelier."
+      }
+    ],
+    "alternative_paths": [
+      {
+        "description": "Remotion kurulup önceki React sahneleri yeniden kullanılır",
+        "total_cost_usd": 0,
+        "quality_level": "standard"
+      }
+    ]
+  },
+  "cost_estimate": {
+    "total_estimated_usd": 0.0,
+    "budget_cap_usd": 2.0,
+    "budget_verdict": "within_budget",
+    "line_items": [
+      {
+        "tool": "kullanıcı ses kaydı",
+        "operation": "Seslendirme (TTS 0/13 yapılandırılmış)",
+        "estimated_usd": 0.0
+      },
+      {
+        "tool": "video_compose (hyperframes)",
+        "operation": "Yerel render",
+        "estimated_usd": 0.0
+      },
+      {
+        "tool": "pixabay_music",
+        "operation": "Telifsiz müzik (isteğe bağlı)",
+        "estimated_usd": 0.0
+      }
+    ]
+  },
+  "approval": {
+    "status": "pending",
+    "user_notes": "Konu ve dil kullanıcı tarafından seçildi (2027-01-01). Görsel yaklaşım, HyperFrames ve müzik planı için onay bekleniyor; kullanıcı ses kaydını gönderdiğinde sorulacak."
+  },
+  "metadata": {
+    "narration_draft": [
+      {
+        "step": "1 Dikkat çek",
+        "text": "Baha stopuňy alýar. Yzyndan edil seniň diýen tarapyňa gidýär. Tanyşmy?",
+        "tr": "Fiyat stop'unu alıyor. Ardından tam senin dediğin yöne gidiyor. Tanıdık mı?",
+        "on_screen": "STOP ✕ … soň uçdy"
+      },
+      {
+        "step": "2 Söz ver",
+        "text": "Bu tötänlik däl. Soňunda stopuňy nirede goýmaly däldigini aýdaryn.",
+        "tr": "Bu tesadüf değil. Sonunda stop'unu nereye koymaman gerektiğini söyleyeceğim.",
+        "on_screen": "Tötänlik däl"
+      },
+      {
+        "step": "3 Birinci bilgi",
+        "text": "Köp adam stopuny şol bir ýerde goýýar: soňky pes nokadyň edil aşagynda.",
+        "tr": "Çoğu kişi stop'unu aynı yere koyuyor: son dibin hemen altına.",
+        "on_screen": "Hemmäniň stopy şu ýerde"
+      },
+      {
+        "step": "4 Merak",
+        "text": "Ýöne esasy zat bu däl.",
+        "tr": "Ama asıl mesele bu değil.",
+        "on_screen": "Esasy zat bu däl"
+      },
+      {
+        "step": "5 İkinci bilgi",
+        "text": "Alyş açan bolsaň, stopuň — aslynda satmak buýrugy. Müňlerçe stop bir ýere ýygnananda, şol ýerde uly satuw üýşýär. ICT muňa likwidlik diýýär. Amerikada muny barladylar: stoplar hakykatdan-da bir ýerde üýşýär.",
+        "tr": "Alış açtıysan stop'un aslında bir satış emri. Binlerce stop aynı yerde toplanınca orada büyük bir satış birikiyor. ICT buna likidite diyor. Amerika'da bunu incelediler: stoplar gerçekten aynı yerde birikiyor.",
+        "on_screen": "Stop = satmak buýrugy · Likwidlik",
+        "footnote": "Çeşme: NY Fed, Staff Report 150"
+      },
+      {
+        "step": "6 Yeniden merak",
+        "text": "Köp adam şu ýerde ýalňyşýar: \"Broker meni awlaýar\" diýýär. Ýok. Seni hiç kim ýeke-ýekeden gözlänok.",
+        "tr": "Çoğu kişi burada yanılıyor: \"Broker beni avlıyor\" diyor. Hayır. Seni kimse tek tek aramıyor.",
+        "on_screen": "\"Broker meni awlaýar\" ✕"
+      },
+      {
+        "step": "7 En güçlü bilgi",
+        "text": "Uly alyja uly satyjy gerek. Şonuň üçin baha köplenç şol üýşmege düşýär, stoplary ýygnaýar, soň yzyna öwrülýär. Düzgün şu: stopuňy hemmäniň goýýan ýerinde goýma. Baha şol ýeri süpürip, yzyna gaýdandan soň gir.",
+        "tr": "Büyük alıcıya büyük satıcı lazım. Bu yüzden fiyat çoğu zaman o yığına iner, stopları toplar, sonra geri döner. Kural şu: stop'unu herkesin koyduğu yere koyma. Fiyat orayı süpürüp geri döndükten sonra gir.",
+        "on_screen": "Süpürdi → gaýtdy → gir",
+        "footnote": "Bu maliýe maslahaty däl. Hiç bir usul kepillik bermeýär."
+      },
+      {
+        "step": "8 Harekete geçir",
+        "text": "Stopuny iň köp aldyrýan dostuňa ugrat.",
+        "tr": "Stop'unu en çok kaptıran arkadaşına gönder.",
+        "on_screen": "Dostuňa ugrat"
+      },
+      {
+        "step": "İmza",
+        "text": "Men Scalperresss. ICT-ni türkmençe, mugt öwredýän.",
+        "tr": "Ben Scalperresss. ICT'yi Türkmence, ücretsiz öğretiyorum.",
+        "on_screen": "Scalperresss"
+      }
+    ],
+    "narration_word_count": 124,
+    "music_options_pending": [
+      "Pixabay'den telifsiz parça",
+      "Kullanıcının kendi parçası (music_library/)",
+      "Müziksiz"
+    ],
+    "provider_comparison": [
+      {
+        "capability": "seslendirme",
+        "options": [
+          {
+            "name": "kullanıcı kaydı",
+            "cost_usd": 0,
+            "available": true
+          },
+          {
+            "name": "TTS",
+            "available": false,
+            "note": "0/13 yapılandırılmış"
+          }
+        ]
+      },
+      {
+        "capability": "müzik",
+        "options": [
+          {
+            "name": "pixabay_music",
+            "cost_usd": 0,
+            "available": true
+          },
+          {
+            "name": "müzik üretimi",
+            "available": false,
+            "note": "0/5 yapılandırılmış"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "version": "1.0",
+  "topic": "Stop neden hep patlıyor? ICT likidite süpürmesi — ~60 sn dikey motion-graphics (Scalperresss, Türkmence)",
+  "research_date": "2027-01-01",
+  "landscape": {
+    "existing_content": [
+      {
+        "title": "Liquidity sweep (TMGM Academy)",
+        "source": "https://www.tmgm.com/en/academy/trading-academy/liquidity-sweep",
+        "angle": "Kavram tanımı",
+        "what_it_covers": "Fiyatın görünür bir dip/tepeyi geçip geri dönmesi; dip altındaki satış tarafı likiditesi"
+      },
+      {
+        "title": "Liquidity Sweep (LuxAlgo library)",
+        "source": "https://www.luxalgo.com/library/concept/liquidity-sweep/",
+        "angle": "Terim ve uyarılar",
+        "what_it_covers": "Stop hunt aynı olayın diğer adı; grafik kasıtlı hedeflemeyi kanıtlayamaz"
+      },
+      {
+        "title": "What is liquidity sweep and how to trade it (ATAS)",
+        "source": "https://atas.net/technical-analysis/what-is-liquidity-sweep-how-to-trade-it",
+        "angle": "Uygulama",
+        "what_it_covers": "Süpürme tek başına giriş değildir; reddedilme ve yapı değişimi beklenir"
+      },
+      {
+        "title": "Stop-Loss Orders and Price Cascades in Currency Markets (NY Fed Staff Report 150, C. Osler)",
+        "source": "https://www.newyorkfed.org/research/staff_reports/sr150",
+        "angle": "Akademik kanıt",
+        "what_it_covers": "Stop emirleri yuvarlak seviyelerin hemen ötesinde kümelenir; fiyat bu seviyelerde olağandışı hızlı hareket eder"
+      }
+    ],
+    "saturated_angles": [
+      "İngilizce uzun ICT/SMC blog yazıları",
+      "'Broker seni avlıyor' komplo anlatımı"
+    ],
+    "underserved_gaps": [
+      "Türkmence, tek grafik üzerinde anlatılan kısa ve dürüst açıklama",
+      "Kavramı akademik kanıtla ve 'kimse seni tek tek aramıyor' düzeltmesiyle veren içerik"
+    ]
+  },
+  "data_points": [
+    {
+      "claim": "Gerçekleşen stop-loss satış emirleri yuvarlak sayıların hemen altında, alış stopları hemen üstünde kümelenir; fiyat bu seviyelerde olağandışı hızlı hareket eder ve stoplar dalgalar hâlinde tetiklenir. Çalışma nedenselliği kanıtlayamadığını belirtir.",
+      "source_url": "https://www.newyorkfed.org/research/staff_reports/sr150",
+      "source_name": "Federal Reserve Bank of New York, Staff Report 150 (Carol Osler, 2002)",
+      "credibility": "primary_source",
+      "surprise_factor": "notable",
+      "usable_as": "'Amerikada barladylar' satırı ve ekran dipnotu"
+    },
+    {
+      "claim": "Diplerin altındaki satış tarafı likiditesi, long pozisyonların stop-loss emirlerinden (bunlar satış emridir) ve kırılım satış stoplarından oluşur; eşit diplerde yoğunlaşır.",
+      "source_url": "https://www.tmgm.com/en/academy/trading-academy/liquidity-sweep",
+      "source_name": "eğitim siteleri (TMGM / LuxAlgo / ATAS / Equiti), arama özetinden",
+      "credibility": "secondary_source",
+      "surprise_factor": "surprising",
+      "usable_as": "ikinci bilgi"
+    },
+    {
+      "claim": "Süpürme tek başına giriş sinyali değildir; fiyatın seviyeyi reddedip aralığa geri kapanması ve yapının değişmesi beklenir.",
+      "source_url": "https://atas.net/technical-analysis/what-is-liquidity-sweep-how-to-trade-it",
+      "source_name": "eğitim siteleri (TMGM / LuxAlgo / ATAS / Equiti), arama özetinden",
+      "credibility": "secondary_source",
+      "surprise_factor": "notable",
+      "usable_as": "en güçlü bilgi / kural"
+    },
+    {
+      "claim": "'Stop hunt' kasıtlı hedefleme ima eder; hiçbir grafik bu niyeti kanıtlayamaz.",
+      "source_url": "https://www.luxalgo.com/library/concept/liquidity-sweep/",
+      "source_name": "eğitim siteleri (TMGM / LuxAlgo / ATAS / Equiti), arama özetinden",
+      "credibility": "secondary_source",
+      "surprise_factor": "counterintuitive",
+      "usable_as": "yeniden merak (efsane düzeltme)"
+    },
+    {
+      "claim": "@scalperresss hesabında (44 video okundu) kişi hikâyeleri 5,9–8,9 bin, eğitim videoları 1,5–5 bin, Aralık haber/genel konuları 400–950 izlenme aldı; en iyi video 'ICT-ni türkmençe, noldan, mugt öwredýän' 12,6 bin.",
+      "source_url": "https://www.tiktok.com/@scalperresss",
+      "source_name": "TikTok hesabı, 2027-01-01 okuması",
+      "credibility": "primary_source",
+      "surprise_factor": "notable",
+      "usable_as": "konu ve süre kararı"
+    }
+  ],
+  "audience_insights": {
+    "common_questions": [
+      "Stopum neden hep patlıyor?",
+      "Broker stopumu görüyor mu?",
+      "Stopu nereye koymalıyım?"
+    ],
+    "misconceptions": [
+      {
+        "myth": "Broker beni tek tek avlıyor.",
+        "reality": "Stoplar aynı seviyelerde kümelenir; fiyat o kümeye ulaşınca hızlanır. Kasıtlı hedefleme grafikten kanıtlanamaz."
+      },
+      {
+        "myth": "Süpürme görünce hemen girilir.",
+        "reality": "Süpürme tek başına sinyal değildir; geri dönüş beklenir."
+      }
+    ],
+    "knowledge_level": "beginner",
+    "pain_points": [
+      "Stop patladıktan sonra fiyatın beklenen yöne gitmesi",
+      "Herkesle aynı yere stop koymak"
+    ]
+  },
+  "angles_discovered": [
+    {
+      "name": "Tek grafik üzerinde mekanik",
+      "hook": "Baha stopuňy alýar. Yzyndan edil seniň diýen tarapyňa gidýär.",
+      "type": "evergreen",
+      "why_now": "Hesabın ICT eğitimi vaadine doğrudan bağlanıyor.",
+      "grounded_in": [
+        "Satış tarafı likiditesi",
+        "Süpürme sonrası giriş"
+      ]
+    },
+    {
+      "name": "Efsane düzeltme",
+      "hook": "'Broker meni awlaýar' diýýäň. Ýok.",
+      "type": "contrarian",
+      "why_now": "Yaygın komplo anlatımına dürüst karşılık.",
+      "grounded_in": [
+        "Grafik niyeti kanıtlayamaz"
+      ]
+    },
+    {
+      "name": "Fed araştırması",
+      "hook": "Amerikada muny barladylar.",
+      "type": "data_driven",
+      "why_now": "Kullanıcının videolarında 'barladylar' kalıbı güven veriyor.",
+      "grounded_in": [
+        "NY Fed SR150"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.newyorkfed.org/research/staff_reports/sr150",
+      "title": "Stop-Loss Orders and Price Cascades in Currency Markets (NY Fed SR150)",
+      "used_for": "stop kümelenmesi",
+      "reliability": "primary"
+    },
+    {
+      "url": "https://www.tmgm.com/en/academy/trading-academy/liquidity-sweep",
+      "title": "Liquidity sweep (TMGM)",
+      "used_for": "kavram tanımı",
+      "reliability": "secondary"
+    },
+    {
+      "url": "https://www.luxalgo.com/library/concept/liquidity-sweep/",
+      "title": "Liquidity Sweep (LuxAlgo)",
+      "used_for": "stop hunt terimi ve uyarı",
+      "reliability": "secondary"
+    },
+    {
+      "url": "https://atas.net/technical-analysis/what-is-liquidity-sweep-how-to-trade-it",
+      "title": "What is liquidity sweep (ATAS)",
+      "used_for": "giriş kuralı",
+      "reliability": "secondary"
+    },
+    {
+      "url": "https://www.equiti.com/uae-en/news/trading-ideas/liquidity-sweeps-explained-how-to-identify-and-trade-them/",
+      "title": "Liquidity sweeps explained (Equiti)",
+      "used_for": "teyit",
+      "reliability": "secondary"
+    },
+    {
+      "url": "https://www.tiktok.com/@scalperresss",
+      "title": "@scalperresss TikTok hesabı",
+      "used_for": "hesap performansı",
+      "reliability": "primary"
+    }
+  ],
+  "research_summary": "Stoplar aynı seviyelerde kümelenir (NY Fed araştırması) ve ICT bu kümeye likidite der; fiyat çoğu zaman kümeyi süpürüp döner. Dürüst çerçeve: kimse izleyiciyi tek tek avlamıyor ve hiçbir yöntem garanti vermiyor.",
+  "metadata": {
+    "language": "Türkmence (kullanıcı seçti)",
+    "structure_formula": [
+      "dikkat çek",
+      "söz ver",
+      "1. bilgi",
+      "merak uyandır",
+      "2. bilgi",
+      "yeniden merak",
+      "en güçlü bilgi",
+      "harekete geçir"
+    ]
+  }
+}

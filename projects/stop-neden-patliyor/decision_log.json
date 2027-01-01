@@ -1,0 +1,182 @@
+{
+  "version": "1.0",
+  "project_id": "stop-neden-patliyor",
+  "decisions": [
+    {
+      "decision_id": "d001",
+      "stage": "proposal",
+      "category": "pipeline_selection",
+      "subject": "Pipeline",
+      "options_considered": [
+        {
+          "option_id": "animation",
+          "label": "animation",
+          "score": 0.9,
+          "reason": "Motion-graphics odakl\u0131"
+        },
+        {
+          "option_id": "animated-explainer",
+          "label": "animated-explainer",
+          "score": 0.4,
+          "reason": "\u00dcretilmi\u015f g\u00f6rsel + TTS a\u011f\u0131rl\u0131kl\u0131; ikisi de yok"
+        }
+      ],
+      "selected": "animation",
+      "reason": "Kullan\u0131c\u0131 motion-graphics tarz\u0131 istedi.",
+      "user_visible": true
+    },
+    {
+      "decision_id": "d002",
+      "stage": "proposal",
+      "category": "concept_selection",
+      "subject": "Video konusu",
+      "options_considered": [
+        {
+          "option_id": "stop",
+          "label": "Stop'un neden hep patl\u0131yor?",
+          "score": 1.0,
+          "reason": "Kullan\u0131c\u0131 se\u00e7ti"
+        },
+        {
+          "option_id": "kotegawa",
+          "label": "13 bin $ \u2192 150 milyon $",
+          "score": 0.8,
+          "reason": "Ajan \u00f6nerisiydi",
+          "rejected_because": "Kullan\u0131c\u0131 di\u011ferini se\u00e7ti"
+        },
+        {
+          "option_id": "hesap-yonetimi",
+          "label": "'Paran\u0131 ben i\u015fleteyim' tuza\u011f\u0131",
+          "score": 0.6,
+          "reason": "Se\u00e7ilmedi"
+        },
+        {
+          "option_id": "indikator",
+          "label": "\u0130ndikat\u00f6r m\u00fc, \u00e7\u0131plak grafik mi?",
+          "score": 0.6,
+          "reason": "Se\u00e7ilmedi"
+        },
+        {
+          "option_id": "kaldirac",
+          "label": "Kald\u0131ra\u00e7 / Y\u00fczde 1",
+          "score": 0.0,
+          "reason": "\u00d6nceki \u00f6neri",
+          "rejected_because": "Kullan\u0131c\u0131: 'Bu konu de\u011fil'"
+        }
+      ],
+      "selected": "stop",
+      "reason": "Kullan\u0131c\u0131 soru kart\u0131nda bu konuyu ve T\u00fcrkmence dilini se\u00e7ti.",
+      "user_visible": true,
+      "user_approved": true
+    },
+    {
+      "decision_id": "d003",
+      "stage": "proposal",
+      "category": "concept_selection",
+      "subject": "G\u00f6rsel yakla\u015f\u0131m",
+      "options_considered": [
+        {
+          "option_id": "A",
+          "label": "Tek grafik",
+          "score": 0.85,
+          "reason": "Konuya en do\u011fal oturan"
+        },
+        {
+          "option_id": "B",
+          "label": "Sohbet",
+          "score": 0.6,
+          "reason": "Efsane d\u00fczeltmeye uygun"
+        },
+        {
+          "option_id": "C",
+          "label": "Uly balyk",
+          "score": 0.5,
+          "reason": "ICT vaadinden uzak"
+        }
+      ],
+      "selected": "A",
+      "reason": "Ajan \u00f6nerisi; onay bekleniyor.",
+      "user_visible": true,
+      "user_approved": false
+    },
+    {
+      "decision_id": "d004",
+      "stage": "proposal",
+      "category": "render_runtime_selection",
+      "subject": "Kompozisyon motoru",
+      "options_considered": [
+        {
+          "option_id": "hyperframes",
+          "label": "HyperFrames (HTML/CSS/GSAP)",
+          "score": 0.85,
+          "reason": "Kinetik tipografi ve grafik \u00e7izimi i\u00e7in do\u011fal; kurulu"
+        },
+        {
+          "option_id": "remotion",
+          "label": "Remotion (React)",
+          "score": 0.4,
+          "reason": "\u00d6nceki sahneler React'te",
+          "rejected_because": "runtime not available on this machine (node_modules kurulu de\u011fil)"
+        },
+        {
+          "option_id": "ffmpeg",
+          "label": "FFmpeg",
+          "score": 0.1,
+          "reason": "Hareketli grafik i\u00e7in uygun de\u011fil"
+        }
+      ],
+      "selected": "hyperframes",
+      "reason": "Bu ortamda tek haz\u0131r hareketli-grafik motoru. Kullan\u0131c\u0131 isterse Remotion kurulabilir; onay bekleniyor.",
+      "user_visible": true,
+      "user_approved": false
+    },
+    {
+      "decision_id": "d005",
+      "stage": "proposal",
+      "category": "composition_mode",
+      "subject": "Yaz\u0131m modu",
+      "options_considered": [
+        {
+          "option_id": "atelier",
+          "label": "Atelier",
+          "score": 0.8,
+          "reason": "\u00d6zg\u00fcn g\u00f6r\u00fcn\u00fcm"
+        },
+        {
+          "option_id": "templated",
+          "label": "\u015eablon",
+          "score": 0.4,
+          "reason": "H\u0131zl\u0131 ama benzer g\u00f6r\u00fcn\u00fcm"
+        }
+      ],
+      "selected": "atelier",
+      "reason": "\u00d6nceki videolardaki tekrar eden g\u00f6r\u00fcn\u00fcmden \u00e7\u0131kmak i\u00e7in; onay bekleniyor.",
+      "user_visible": true,
+      "user_approved": false
+    },
+    {
+      "decision_id": "d006",
+      "stage": "proposal",
+      "category": "voice_selection",
+      "subject": "Seslendirme kayna\u011f\u0131",
+      "options_considered": [
+        {
+          "option_id": "user_recording",
+          "label": "Kullan\u0131c\u0131n\u0131n kendi ses kayd\u0131 (T\u00fcrkmence)",
+          "score": 0.95,
+          "reason": "Kullan\u0131c\u0131 kendisi g\u00f6nderece\u011fini s\u00f6yledi"
+        },
+        {
+          "option_id": "tts",
+          "label": "TTS",
+          "score": 0.0,
+          "reason": "0/13 yap\u0131land\u0131r\u0131lm\u0131\u015f"
+        }
+      ],
+      "selected": "user_recording",
+      "reason": "Kullan\u0131c\u0131 talimat\u0131.",
+      "user_visible": true,
+      "user_approved": true
+    }
+  ]
+}

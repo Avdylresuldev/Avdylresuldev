@@ -1,0 +1,446 @@
+{
+  "version": "1.0",
+  "project_id": "stop-neden-patliyor",
+  "pipeline_type": "animation",
+  "stage": "proposal",
+  "status": "awaiting_human",
+  "timestamp": "2027-01-01T04:34:27.284910+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": true,
+  "human_approved": false,
+  "artifacts": {
+    "proposal_packet": {
+      "version": "1.0",
+      "concept_options": [
+        {
+          "id": "A",
+          "title": "Tek grafik",
+          "hook": "Baha stopu\u0148y al\u00fdar. Yzyndan edil seni\u0148 di\u00fden tarapy\u0148a gid\u00fd\u00e4r.",
+          "narrative_structure": "problem_solution",
+          "visual_approach": "B\u00fct\u00fcn video tek bir mum grafi\u011fi \u00fczerinde ge\u00e7er; kamera grafik boyunca kayar. Koyu zemin + tek vurgu (alt\u0131n), k\u0131rm\u0131z\u0131 yaln\u0131zca stop etiketleri. Ge\u00e7i\u015fler kamera hareketi ve fitilden do\u011far; halka ge\u00e7i\u015fi yok.",
+          "target_platform": "tiktok",
+          "target_audience": "T\u00fcrkmence konu\u015fan yeni ba\u015flayan trader'lar",
+          "target_duration_seconds": 60,
+          "tone": "sakin, net, d\u00fcr\u00fcst",
+          "cta": "Stopuny i\u0148 k\u00f6p aldyr\u00fdan dostu\u0148a ugrat",
+          "why_this_works": "Konu zaten bir grafik olay\u0131; tek tuval referanslardaki s\u00fcrekli kamera diline ve 'tek zemin, tek vurgu' kural\u0131na oturuyor."
+        },
+        {
+          "id": "B",
+          "title": "Sohbet",
+          "hook": "\"\u00ddene stopumy aldylar!\"",
+          "narrative_structure": "myth_busting",
+          "visual_approach": "Mesajla\u015fma aray\u00fcz\u00fc: trader ile 'bazar' aras\u0131nda sohbet balonlar\u0131; grafik k\u00fc\u00e7\u00fck kartlarda.",
+          "target_platform": "tiktok",
+          "target_audience": "T\u00fcrkmence konu\u015fan yeni ba\u015flayan trader'lar",
+          "target_duration_seconds": 60,
+          "tone": "sakin, net, d\u00fcr\u00fcst",
+          "cta": "Stopuny i\u0148 k\u00f6p aldyr\u00fdan dostu\u0148a ugrat",
+          "why_this_works": "Sahte aray\u00fcz 8 referansta hik\u00e2yeyi ta\u015f\u0131yordu; efsane d\u00fczeltmeye uygun."
+        },
+        {
+          "id": "C",
+          "title": "Uly balyk",
+          "hook": "Uly balyga k\u00f6p ki\u00e7i balyk gerek.",
+          "narrative_structure": "analogy",
+          "visual_approach": "Benzetme: b\u00fcy\u00fck bal\u0131k ve k\u00fc\u00e7\u00fck bal\u0131k s\u00fcr\u00fcs\u00fc; \u00e7izim a\u011f\u0131rl\u0131kl\u0131, grafik sonda.",
+          "target_platform": "tiktok",
+          "target_audience": "T\u00fcrkmence konu\u015fan yeni ba\u015flayan trader'lar",
+          "target_duration_seconds": 60,
+          "tone": "sakin, net, d\u00fcr\u00fcst",
+          "cta": "Stopuny i\u0148 k\u00f6p aldyr\u00fdan dostu\u0148a ugrat",
+          "why_this_works": "Kavram\u0131 trading bilmeyene de anlat\u0131r; ancak ICT e\u011fitimi vaadinden uzakla\u015f\u0131r."
+        }
+      ],
+      "selected_concept": {
+        "concept_id": "A",
+        "rationale": "Konuyu ('Stop'un neden hep patl\u0131yor?') ve dili (T\u00fcrkmence) kullan\u0131c\u0131 se\u00e7ti. G\u00f6rsel yakla\u015f\u0131m A ajan \u00f6nerisi; onay bekleniyor."
+      },
+      "production_plan": {
+        "pipeline": "animation",
+        "renderer_family": "animation-first",
+        "render_runtime": "hyperframes",
+        "composition_mode": "atelier",
+        "delivery_promise": {
+          "promise_type": "motion_led",
+          "motion_required": true,
+          "tone_mode": "sakin-net e\u011fitim",
+          "quality_floor": "presentable"
+        },
+        "stages": [
+          {
+            "stage": "script",
+            "tools": [],
+            "approach": "8 ad\u0131ml\u0131 form\u00fcl, 124 kelime, ~60 sn, T\u00fcrkmence; seslendirmeyi kullan\u0131c\u0131 kaydedecek."
+          },
+          {
+            "stage": "scene_plan",
+            "tools": [
+              {
+                "tool_name": "transcriber",
+                "role": "Ses kayd\u0131ndan kelime zamanlamas\u0131",
+                "available": true
+              }
+            ],
+            "approach": "Sahneler ses kayd\u0131na g\u00f6re kilitlenir; ekranda en fazla 5 kelime; tek grafik tuvali."
+          },
+          {
+            "stage": "assets",
+            "tools": [
+              {
+                "tool_name": "pixabay_music",
+                "role": "Telifsiz fon m\u00fczi\u011fi (iste\u011fe ba\u011fl\u0131)",
+                "available": true
+              }
+            ],
+            "approach": "G\u00f6rseller kodla \u00e7izilir (SVG/CSS); \u00fcretilmi\u015f g\u00f6rsel yok."
+          },
+          {
+            "stage": "compose",
+            "tools": [
+              {
+                "tool_name": "video_compose",
+                "role": "HyperFrames render 1080\u00d71920",
+                "available": true
+              },
+              {
+                "tool_name": "audio_mixer",
+                "role": "Ses + m\u00fczik miksi",
+                "available": true
+              }
+            ],
+            "approach": "1080\u00d71920, 30 fps; ses yakla\u015f\u0131k \u221214 LUFS."
+          }
+        ],
+        "quality_tradeoffs": [
+          {
+            "tradeoff": "Remotion bu ortamda kurulu de\u011fil; yaln\u0131zca HyperFrames ve FFmpeg haz\u0131r.",
+            "recommendation": "HyperFrames ile ilerle."
+          },
+          {
+            "tradeoff": "Atelier kompozisyon \u015fablona g\u00f6re daha fazla iterasyon ister.",
+            "recommendation": "\u00d6nceki videolardaki tekrar eden g\u00f6r\u00fcn\u00fcmden \u00e7\u0131kmak i\u00e7in atelier."
+          }
+        ],
+        "alternative_paths": [
+          {
+            "description": "Remotion kurulup \u00f6nceki React sahneleri yeniden kullan\u0131l\u0131r",
+            "total_cost_usd": 0,
+            "quality_level": "standard"
+          }
+        ],
+        "decision_log_ref": "/home/user/Avdylresuldev/projects/stop-neden-patliyor/decision_log.json"
+      },
+      "cost_estimate": {
+        "total_estimated_usd": 0.0,
+        "budget_cap_usd": 2.0,
+        "budget_verdict": "within_budget",
+        "line_items": [
+          {
+            "tool": "kullan\u0131c\u0131 ses kayd\u0131",
+            "operation": "Seslendirme (TTS 0/13 yap\u0131land\u0131r\u0131lm\u0131\u015f)",
+            "estimated_usd": 0.0
+          },
+          {
+            "tool": "video_compose (hyperframes)",
+            "operation": "Yerel render",
+            "estimated_usd": 0.0
+          },
+          {
+            "tool": "pixabay_music",
+            "operation": "Telifsiz m\u00fczik (iste\u011fe ba\u011fl\u0131)",
+            "estimated_usd": 0.0
+          }
+        ]
+      },
+      "approval": {
+        "status": "pending",
+        "user_notes": "Konu ve dil kullan\u0131c\u0131 taraf\u0131ndan se\u00e7ildi (2027-01-01). G\u00f6rsel yakla\u015f\u0131m, HyperFrames ve m\u00fczik plan\u0131 i\u00e7in onay bekleniyor; kullan\u0131c\u0131 ses kayd\u0131n\u0131 g\u00f6nderdi\u011finde sorulacak."
+      },
+      "metadata": {
+        "narration_draft": [
+          {
+            "step": "1 Dikkat \u00e7ek",
+            "text": "Baha stopu\u0148y al\u00fdar. Yzyndan edil seni\u0148 di\u00fden tarapy\u0148a gid\u00fd\u00e4r. Tany\u015fmy?",
+            "tr": "Fiyat stop'unu al\u0131yor. Ard\u0131ndan tam senin dedi\u011fin y\u00f6ne gidiyor. Tan\u0131d\u0131k m\u0131?",
+            "on_screen": "STOP \u2715 \u2026 so\u0148 u\u00e7dy"
+          },
+          {
+            "step": "2 S\u00f6z ver",
+            "text": "Bu t\u00f6t\u00e4nlik d\u00e4l. So\u0148unda stopu\u0148y nirede go\u00fdmaly d\u00e4ldigini a\u00fddaryn.",
+            "tr": "Bu tesad\u00fcf de\u011fil. Sonunda stop'unu nereye koymaman gerekti\u011fini s\u00f6yleyece\u011fim.",
+            "on_screen": "T\u00f6t\u00e4nlik d\u00e4l"
+          },
+          {
+            "step": "3 Birinci bilgi",
+            "text": "K\u00f6p adam stopuny \u015fol bir \u00fderde go\u00fd\u00fdar: so\u0148ky pes nokady\u0148 edil a\u015fagynda.",
+            "tr": "\u00c7o\u011fu ki\u015fi stop'unu ayn\u0131 yere koyuyor: son dibin hemen alt\u0131na.",
+            "on_screen": "Hemm\u00e4ni\u0148 stopy \u015fu \u00fderde"
+          },
+          {
+            "step": "4 Merak",
+            "text": "\u00dd\u00f6ne esasy zat bu d\u00e4l.",
+            "tr": "Ama as\u0131l mesele bu de\u011fil.",
+            "on_screen": "Esasy zat bu d\u00e4l"
+          },
+          {
+            "step": "5 \u0130kinci bilgi",
+            "text": "Aly\u015f a\u00e7an bolsa\u0148, stopu\u0148 \u2014 aslynda satmak bu\u00fdrugy. M\u00fc\u0148ler\u00e7e stop bir \u00fdere \u00fdygnananda, \u015fol \u00fderde uly satuw \u00fc\u00fd\u015f\u00fd\u00e4r. ICT mu\u0148a likwidlik di\u00fd\u00fd\u00e4r. Amerikada muny barladylar: stoplar hakykatdan-da bir \u00fderde \u00fc\u00fd\u015f\u00fd\u00e4r.",
+            "tr": "Al\u0131\u015f a\u00e7t\u0131ysan stop'un asl\u0131nda bir sat\u0131\u015f emri. Binlerce stop ayn\u0131 yerde toplan\u0131nca orada b\u00fcy\u00fck bir sat\u0131\u015f birikiyor. ICT buna likidite diyor. Amerika'da bunu incelediler: stoplar ger\u00e7ekten ayn\u0131 yerde birikiyor.",
+            "on_screen": "Stop = satmak bu\u00fdrugy \u00b7 Likwidlik",
+            "footnote": "\u00c7e\u015fme: NY Fed, Staff Report 150"
+          },
+          {
+            "step": "6 Yeniden merak",
+            "text": "K\u00f6p adam \u015fu \u00fderde \u00fdal\u0148y\u015f\u00fdar: \"Broker meni awla\u00fdar\" di\u00fd\u00fd\u00e4r. \u00ddok. Seni hi\u00e7 kim \u00fdeke-\u00fdekeden g\u00f6zl\u00e4nok.",
+            "tr": "\u00c7o\u011fu ki\u015fi burada yan\u0131l\u0131yor: \"Broker beni avl\u0131yor\" diyor. Hay\u0131r. Seni kimse tek tek aram\u0131yor.",
+            "on_screen": "\"Broker meni awla\u00fdar\" \u2715"
+          },
+          {
+            "step": "7 En g\u00fc\u00e7l\u00fc bilgi",
+            "text": "Uly alyja uly satyjy gerek. \u015eonu\u0148 \u00fc\u00e7in baha k\u00f6plen\u00e7 \u015fol \u00fc\u00fd\u015fmege d\u00fc\u015f\u00fd\u00e4r, stoplary \u00fdygna\u00fdar, so\u0148 yzyna \u00f6wr\u00fcl\u00fd\u00e4r. D\u00fczg\u00fcn \u015fu: stopu\u0148y hemm\u00e4ni\u0148 go\u00fd\u00fdan \u00fderinde go\u00fdma. Baha \u015fol \u00fderi s\u00fcp\u00fcrip, yzyna ga\u00fddandan so\u0148 gir.",
+            "tr": "B\u00fcy\u00fck al\u0131c\u0131ya b\u00fcy\u00fck sat\u0131c\u0131 laz\u0131m. Bu y\u00fczden fiyat \u00e7o\u011fu zaman o y\u0131\u011f\u0131na iner, stoplar\u0131 toplar, sonra geri d\u00f6ner. Kural \u015fu: stop'unu herkesin koydu\u011fu yere koyma. Fiyat oray\u0131 s\u00fcp\u00fcr\u00fcp geri d\u00f6nd\u00fckten sonra gir.",
+            "on_screen": "S\u00fcp\u00fcrdi \u2192 ga\u00fdtdy \u2192 gir",
+            "footnote": "Bu mali\u00fde maslahaty d\u00e4l. Hi\u00e7 bir usul kepillik berme\u00fd\u00e4r."
+          },
+          {
+            "step": "8 Harekete ge\u00e7ir",
+            "text": "Stopuny i\u0148 k\u00f6p aldyr\u00fdan dostu\u0148a ugrat.",
+            "tr": "Stop'unu en \u00e7ok kapt\u0131ran arkada\u015f\u0131na g\u00f6nder.",
+            "on_screen": "Dostu\u0148a ugrat"
+          },
+          {
+            "step": "\u0130mza",
+            "text": "Men Scalperresss. ICT-ni t\u00fcrkmen\u00e7e, mugt \u00f6wred\u00fd\u00e4n.",
+            "tr": "Ben Scalperresss. ICT'yi T\u00fcrkmence, \u00fccretsiz \u00f6\u011fretiyorum.",
+            "on_screen": "Scalperresss"
+          }
+        ],
+        "narration_word_count": 124,
+        "music_options_pending": [
+          "Pixabay'den telifsiz par\u00e7a",
+          "Kullan\u0131c\u0131n\u0131n kendi par\u00e7as\u0131 (music_library/)",
+          "M\u00fcziksiz"
+        ],
+        "provider_comparison": [
+          {
+            "capability": "seslendirme",
+            "options": [
+              {
+                "name": "kullan\u0131c\u0131 kayd\u0131",
+                "cost_usd": 0,
+                "available": true
+              },
+              {
+                "name": "TTS",
+                "available": false,
+                "note": "0/13 yap\u0131land\u0131r\u0131lm\u0131\u015f"
+              }
+            ]
+          },
+          {
+            "capability": "m\u00fczik",
+            "options": [
+              {
+                "name": "pixabay_music",
+                "cost_usd": 0,
+                "available": true
+              },
+              {
+                "name": "m\u00fczik \u00fcretimi",
+                "available": false,
+                "note": "0/5 yap\u0131land\u0131r\u0131lm\u0131\u015f"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "decision_log": {
+      "version": "1.0",
+      "project_id": "stop-neden-patliyor",
+      "decisions": [
+        {
+          "decision_id": "d001",
+          "stage": "proposal",
+          "category": "pipeline_selection",
+          "subject": "Pipeline",
+          "options_considered": [
+            {
+              "option_id": "animation",
+              "label": "animation",
+              "score": 0.9,
+              "reason": "Motion-graphics odakl\u0131"
+            },
+            {
+              "option_id": "animated-explainer",
+              "label": "animated-explainer",
+              "score": 0.4,
+              "reason": "\u00dcretilmi\u015f g\u00f6rsel + TTS a\u011f\u0131rl\u0131kl\u0131; ikisi de yok"
+            }
+          ],
+          "selected": "animation",
+          "reason": "Kullan\u0131c\u0131 motion-graphics tarz\u0131 istedi.",
+          "user_visible": true
+        },
+        {
+          "decision_id": "d002",
+          "stage": "proposal",
+          "category": "concept_selection",
+          "subject": "Video konusu",
+          "options_considered": [
+            {
+              "option_id": "stop",
+              "label": "Stop'un neden hep patl\u0131yor?",
+              "score": 1.0,
+              "reason": "Kullan\u0131c\u0131 se\u00e7ti"
+            },
+            {
+              "option_id": "kotegawa",
+              "label": "13 bin $ \u2192 150 milyon $",
+              "score": 0.8,
+              "reason": "Ajan \u00f6nerisiydi",
+              "rejected_because": "Kullan\u0131c\u0131 di\u011ferini se\u00e7ti"
+            },
+            {
+              "option_id": "hesap-yonetimi",
+              "label": "'Paran\u0131 ben i\u015fleteyim' tuza\u011f\u0131",
+              "score": 0.6,
+              "reason": "Se\u00e7ilmedi"
+            },
+            {
+              "option_id": "indikator",
+              "label": "\u0130ndikat\u00f6r m\u00fc, \u00e7\u0131plak grafik mi?",
+              "score": 0.6,
+              "reason": "Se\u00e7ilmedi"
+            },
+            {
+              "option_id": "kaldirac",
+              "label": "Kald\u0131ra\u00e7 / Y\u00fczde 1",
+              "score": 0.0,
+              "reason": "\u00d6nceki \u00f6neri",
+              "rejected_because": "Kullan\u0131c\u0131: 'Bu konu de\u011fil'"
+            }
+          ],
+          "selected": "stop",
+          "reason": "Kullan\u0131c\u0131 soru kart\u0131nda bu konuyu ve T\u00fcrkmence dilini se\u00e7ti.",
+          "user_visible": true,
+          "user_approved": true
+        },
+        {
+          "decision_id": "d003",
+          "stage": "proposal",
+          "category": "concept_selection",
+          "subject": "G\u00f6rsel yakla\u015f\u0131m",
+          "options_considered": [
+            {
+              "option_id": "A",
+              "label": "Tek grafik",
+              "score": 0.85,
+              "reason": "Konuya en do\u011fal oturan"
+            },
+            {
+              "option_id": "B",
+              "label": "Sohbet",
+              "score": 0.6,
+              "reason": "Efsane d\u00fczeltmeye uygun"
+            },
+            {
+              "option_id": "C",
+              "label": "Uly balyk",
+              "score": 0.5,
+              "reason": "ICT vaadinden uzak"
+            }
+          ],
+          "selected": "A",
+          "reason": "Ajan \u00f6nerisi; onay bekleniyor.",
+          "user_visible": true,
+          "user_approved": false
+        },
+        {
+          "decision_id": "d004",
+          "stage": "proposal",
+          "category": "render_runtime_selection",
+          "subject": "Kompozisyon motoru",
+          "options_considered": [
+            {
+              "option_id": "hyperframes",
+              "label": "HyperFrames (HTML/CSS/GSAP)",
+              "score": 0.85,
+              "reason": "Kinetik tipografi ve grafik \u00e7izimi i\u00e7in do\u011fal; kurulu"
+            },
+            {
+              "option_id": "remotion",
+              "label": "Remotion (React)",
+              "score": 0.4,
+              "reason": "\u00d6nceki sahneler React'te",
+              "rejected_because": "runtime not available on this machine (node_modules kurulu de\u011fil)"
+            },
+            {
+              "option_id": "ffmpeg",
+              "label": "FFmpeg",
+              "score": 0.1,
+              "reason": "Hareketli grafik i\u00e7in uygun de\u011fil"
+            }
+          ],
+          "selected": "hyperframes",
+          "reason": "Bu ortamda tek haz\u0131r hareketli-grafik motoru. Kullan\u0131c\u0131 isterse Remotion kurulabilir; onay bekleniyor.",
+          "user_visible": true,
+          "user_approved": false
+        },
+        {
+          "decision_id": "d005",
+          "stage": "proposal",
+          "category": "composition_mode",
+          "subject": "Yaz\u0131m modu",
+          "options_considered": [
+            {
+              "option_id": "atelier",
+              "label": "Atelier",
+              "score": 0.8,
+              "reason": "\u00d6zg\u00fcn g\u00f6r\u00fcn\u00fcm"
+            },
+            {
+              "option_id": "templated",
+              "label": "\u015eablon",
+              "score": 0.4,
+              "reason": "H\u0131zl\u0131 ama benzer g\u00f6r\u00fcn\u00fcm"
+            }
+          ],
+          "selected": "atelier",
+          "reason": "\u00d6nceki videolardaki tekrar eden g\u00f6r\u00fcn\u00fcmden \u00e7\u0131kmak i\u00e7in; onay bekleniyor.",
+          "user_visible": true,
+          "user_approved": false
+        },
+        {
+          "decision_id": "d006",
+          "stage": "proposal",
+          "category": "voice_selection",
+          "subject": "Seslendirme kayna\u011f\u0131",
+          "options_considered": [
+            {
+              "option_id": "user_recording",
+              "label": "Kullan\u0131c\u0131n\u0131n kendi ses kayd\u0131 (T\u00fcrkmence)",
+              "score": 0.95,
+              "reason": "Kullan\u0131c\u0131 kendisi g\u00f6nderece\u011fini s\u00f6yledi"
+            },
+            {
+              "option_id": "tts",
+              "label": "TTS",
+              "score": 0.0,
+              "reason": "0/13 yap\u0131land\u0131r\u0131lm\u0131\u015f"
+            }
+          ],
+          "selected": "user_recording",
+          "reason": "Kullan\u0131c\u0131 talimat\u0131.",
+          "user_visible": true,
+          "user_approved": true
+        }
+      ]
+    }
+  },
+  "cost_snapshot": {
+    "estimated_total_usd": 0.0,
+    "spent_usd": 0.0
+  }
+}

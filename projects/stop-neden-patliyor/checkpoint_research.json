@@ -1,0 +1,200 @@
+{
+  "version": "1.0",
+  "project_id": "stop-neden-patliyor",
+  "pipeline_type": "animation",
+  "stage": "research",
+  "status": "completed",
+  "timestamp": "2027-01-01T04:34:27.244883+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": false,
+  "human_approved": false,
+  "artifacts": {
+    "research_brief": {
+      "version": "1.0",
+      "topic": "Stop neden hep patl\u0131yor? ICT likidite s\u00fcp\u00fcrmesi \u2014 ~60 sn dikey motion-graphics (Scalperresss, T\u00fcrkmence)",
+      "research_date": "2027-01-01",
+      "landscape": {
+        "existing_content": [
+          {
+            "title": "Liquidity sweep (TMGM Academy)",
+            "source": "https://www.tmgm.com/en/academy/trading-academy/liquidity-sweep",
+            "angle": "Kavram tan\u0131m\u0131",
+            "what_it_covers": "Fiyat\u0131n g\u00f6r\u00fcn\u00fcr bir dip/tepeyi ge\u00e7ip geri d\u00f6nmesi; dip alt\u0131ndaki sat\u0131\u015f taraf\u0131 likiditesi"
+          },
+          {
+            "title": "Liquidity Sweep (LuxAlgo library)",
+            "source": "https://www.luxalgo.com/library/concept/liquidity-sweep/",
+            "angle": "Terim ve uyar\u0131lar",
+            "what_it_covers": "Stop hunt ayn\u0131 olay\u0131n di\u011fer ad\u0131; grafik kas\u0131tl\u0131 hedeflemeyi kan\u0131tlayamaz"
+          },
+          {
+            "title": "What is liquidity sweep and how to trade it (ATAS)",
+            "source": "https://atas.net/technical-analysis/what-is-liquidity-sweep-how-to-trade-it",
+            "angle": "Uygulama",
+            "what_it_covers": "S\u00fcp\u00fcrme tek ba\u015f\u0131na giri\u015f de\u011fildir; reddedilme ve yap\u0131 de\u011fi\u015fimi beklenir"
+          },
+          {
+            "title": "Stop-Loss Orders and Price Cascades in Currency Markets (NY Fed Staff Report 150, C. Osler)",
+            "source": "https://www.newyorkfed.org/research/staff_reports/sr150",
+            "angle": "Akademik kan\u0131t",
+            "what_it_covers": "Stop emirleri yuvarlak seviyelerin hemen \u00f6tesinde k\u00fcmelenir; fiyat bu seviyelerde ola\u011fand\u0131\u015f\u0131 h\u0131zl\u0131 hareket eder"
+          }
+        ],
+        "saturated_angles": [
+          "\u0130ngilizce uzun ICT/SMC blog yaz\u0131lar\u0131",
+          "'Broker seni avl\u0131yor' komplo anlat\u0131m\u0131"
+        ],
+        "underserved_gaps": [
+          "T\u00fcrkmence, tek grafik \u00fczerinde anlat\u0131lan k\u0131sa ve d\u00fcr\u00fcst a\u00e7\u0131klama",
+          "Kavram\u0131 akademik kan\u0131tla ve 'kimse seni tek tek aram\u0131yor' d\u00fczeltmesiyle veren i\u00e7erik"
+        ]
+      },
+      "data_points": [
+        {
+          "claim": "Ger\u00e7ekle\u015fen stop-loss sat\u0131\u015f emirleri yuvarlak say\u0131lar\u0131n hemen alt\u0131nda, al\u0131\u015f stoplar\u0131 hemen \u00fcst\u00fcnde k\u00fcmelenir; fiyat bu seviyelerde ola\u011fand\u0131\u015f\u0131 h\u0131zl\u0131 hareket eder ve stoplar dalgalar h\u00e2linde tetiklenir. \u00c7al\u0131\u015fma nedenselli\u011fi kan\u0131tlayamad\u0131\u011f\u0131n\u0131 belirtir.",
+          "source_url": "https://www.newyorkfed.org/research/staff_reports/sr150",
+          "source_name": "Federal Reserve Bank of New York, Staff Report 150 (Carol Osler, 2002)",
+          "credibility": "primary_source",
+          "surprise_factor": "notable",
+          "usable_as": "'Amerikada barladylar' sat\u0131r\u0131 ve ekran dipnotu"
+        },
+        {
+          "claim": "Diplerin alt\u0131ndaki sat\u0131\u015f taraf\u0131 likiditesi, long pozisyonlar\u0131n stop-loss emirlerinden (bunlar sat\u0131\u015f emridir) ve k\u0131r\u0131l\u0131m sat\u0131\u015f stoplar\u0131ndan olu\u015fur; e\u015fit diplerde yo\u011funla\u015f\u0131r.",
+          "source_url": "https://www.tmgm.com/en/academy/trading-academy/liquidity-sweep",
+          "source_name": "e\u011fitim siteleri (TMGM / LuxAlgo / ATAS / Equiti), arama \u00f6zetinden",
+          "credibility": "secondary_source",
+          "surprise_factor": "surprising",
+          "usable_as": "ikinci bilgi"
+        },
+        {
+          "claim": "S\u00fcp\u00fcrme tek ba\u015f\u0131na giri\u015f sinyali de\u011fildir; fiyat\u0131n seviyeyi reddedip aral\u0131\u011fa geri kapanmas\u0131 ve yap\u0131n\u0131n de\u011fi\u015fmesi beklenir.",
+          "source_url": "https://atas.net/technical-analysis/what-is-liquidity-sweep-how-to-trade-it",
+          "source_name": "e\u011fitim siteleri (TMGM / LuxAlgo / ATAS / Equiti), arama \u00f6zetinden",
+          "credibility": "secondary_source",
+          "surprise_factor": "notable",
+          "usable_as": "en g\u00fc\u00e7l\u00fc bilgi / kural"
+        },
+        {
+          "claim": "'Stop hunt' kas\u0131tl\u0131 hedefleme ima eder; hi\u00e7bir grafik bu niyeti kan\u0131tlayamaz.",
+          "source_url": "https://www.luxalgo.com/library/concept/liquidity-sweep/",
+          "source_name": "e\u011fitim siteleri (TMGM / LuxAlgo / ATAS / Equiti), arama \u00f6zetinden",
+          "credibility": "secondary_source",
+          "surprise_factor": "counterintuitive",
+          "usable_as": "yeniden merak (efsane d\u00fczeltme)"
+        },
+        {
+          "claim": "@scalperresss hesab\u0131nda (44 video okundu) ki\u015fi hik\u00e2yeleri 5,9\u20138,9 bin, e\u011fitim videolar\u0131 1,5\u20135 bin, Aral\u0131k haber/genel konular\u0131 400\u2013950 izlenme ald\u0131; en iyi video 'ICT-ni t\u00fcrkmen\u00e7e, noldan, mugt \u00f6wred\u00fd\u00e4n' 12,6 bin.",
+          "source_url": "https://www.tiktok.com/@scalperresss",
+          "source_name": "TikTok hesab\u0131, 2027-01-01 okumas\u0131",
+          "credibility": "primary_source",
+          "surprise_factor": "notable",
+          "usable_as": "konu ve s\u00fcre karar\u0131"
+        }
+      ],
+      "audience_insights": {
+        "common_questions": [
+          "Stopum neden hep patl\u0131yor?",
+          "Broker stopumu g\u00f6r\u00fcyor mu?",
+          "Stopu nereye koymal\u0131y\u0131m?"
+        ],
+        "misconceptions": [
+          {
+            "myth": "Broker beni tek tek avl\u0131yor.",
+            "reality": "Stoplar ayn\u0131 seviyelerde k\u00fcmelenir; fiyat o k\u00fcmeye ula\u015f\u0131nca h\u0131zlan\u0131r. Kas\u0131tl\u0131 hedefleme grafikten kan\u0131tlanamaz."
+          },
+          {
+            "myth": "S\u00fcp\u00fcrme g\u00f6r\u00fcnce hemen girilir.",
+            "reality": "S\u00fcp\u00fcrme tek ba\u015f\u0131na sinyal de\u011fildir; geri d\u00f6n\u00fc\u015f beklenir."
+          }
+        ],
+        "knowledge_level": "beginner",
+        "pain_points": [
+          "Stop patlad\u0131ktan sonra fiyat\u0131n beklenen y\u00f6ne gitmesi",
+          "Herkesle ayn\u0131 yere stop koymak"
+        ]
+      },
+      "angles_discovered": [
+        {
+          "name": "Tek grafik \u00fczerinde mekanik",
+          "hook": "Baha stopu\u0148y al\u00fdar. Yzyndan edil seni\u0148 di\u00fden tarapy\u0148a gid\u00fd\u00e4r.",
+          "type": "evergreen",
+          "why_now": "Hesab\u0131n ICT e\u011fitimi vaadine do\u011frudan ba\u011flan\u0131yor.",
+          "grounded_in": [
+            "Sat\u0131\u015f taraf\u0131 likiditesi",
+            "S\u00fcp\u00fcrme sonras\u0131 giri\u015f"
+          ]
+        },
+        {
+          "name": "Efsane d\u00fczeltme",
+          "hook": "'Broker meni awla\u00fdar' di\u00fd\u00fd\u00e4\u0148. \u00ddok.",
+          "type": "contrarian",
+          "why_now": "Yayg\u0131n komplo anlat\u0131m\u0131na d\u00fcr\u00fcst kar\u015f\u0131l\u0131k.",
+          "grounded_in": [
+            "Grafik niyeti kan\u0131tlayamaz"
+          ]
+        },
+        {
+          "name": "Fed ara\u015ft\u0131rmas\u0131",
+          "hook": "Amerikada muny barladylar.",
+          "type": "data_driven",
+          "why_now": "Kullan\u0131c\u0131n\u0131n videolar\u0131nda 'barladylar' kal\u0131b\u0131 g\u00fcven veriyor.",
+          "grounded_in": [
+            "NY Fed SR150"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.newyorkfed.org/research/staff_reports/sr150",
+          "title": "Stop-Loss Orders and Price Cascades in Currency Markets (NY Fed SR150)",
+          "used_for": "stop k\u00fcmelenmesi",
+          "reliability": "primary"
+        },
+        {
+          "url": "https://www.tmgm.com/en/academy/trading-academy/liquidity-sweep",
+          "title": "Liquidity sweep (TMGM)",
+          "used_for": "kavram tan\u0131m\u0131",
+          "reliability": "secondary"
+        },
+        {
+          "url": "https://www.luxalgo.com/library/concept/liquidity-sweep/",
+          "title": "Liquidity Sweep (LuxAlgo)",
+          "used_for": "stop hunt terimi ve uyar\u0131",
+          "reliability": "secondary"
+        },
+        {
+          "url": "https://atas.net/technical-analysis/what-is-liquidity-sweep-how-to-trade-it",
+          "title": "What is liquidity sweep (ATAS)",
+          "used_for": "giri\u015f kural\u0131",
+          "reliability": "secondary"
+        },
+        {
+          "url": "https://www.equiti.com/uae-en/news/trading-ideas/liquidity-sweeps-explained-how-to-identify-and-trade-them/",
+          "title": "Liquidity sweeps explained (Equiti)",
+          "used_for": "teyit",
+          "reliability": "secondary"
+        },
+        {
+          "url": "https://www.tiktok.com/@scalperresss",
+          "title": "@scalperresss TikTok hesab\u0131",
+          "used_for": "hesap performans\u0131",
+          "reliability": "primary"
+        }
+      ],
+      "research_summary": "Stoplar ayn\u0131 seviyelerde k\u00fcmelenir (NY Fed ara\u015ft\u0131rmas\u0131) ve ICT bu k\u00fcmeye likidite der; fiyat \u00e7o\u011fu zaman k\u00fcmeyi s\u00fcp\u00fcr\u00fcp d\u00f6ner. D\u00fcr\u00fcst \u00e7er\u00e7eve: kimse izleyiciyi tek tek avlam\u0131yor ve hi\u00e7bir y\u00f6ntem garanti vermiyor.",
+      "metadata": {
+        "language": "T\u00fcrkmence (kullan\u0131c\u0131 se\u00e7ti)",
+        "structure_formula": [
+          "dikkat \u00e7ek",
+          "s\u00f6z ver",
+          "1. bilgi",
+          "merak uyand\u0131r",
+          "2. bilgi",
+          "yeniden merak",
+          "en g\u00fc\u00e7l\u00fc bilgi",
+          "harekete ge\u00e7ir"
+        ]
+      }
+    }
+  }
+}
